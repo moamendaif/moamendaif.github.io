@@ -82,6 +82,9 @@ h2{font-size:34px;font-weight:700;letter-spacing:-.02em}
 .shots img{height:520px;width:auto;border-radius:22px;border:1px solid var(--line);scroll-snap-align:start}
 .shots .ph{flex:0 0 240px;height:500px;border-radius:28px;border:1px dashed rgba(255,255,255,.18);display:grid;place-items:center;color:var(--muted);font-size:14px;background:var(--card)}
 .shots .ph.wide{flex:0 0 calc(50% - 9px);height:330px;border-radius:16px}
+.shots.stack{flex-direction:column;overflow:visible;gap:22px}
+.shots.stack img{width:100%;height:auto;border-radius:20px}
+.status.ok{color:#35E08A;border-color:rgba(53,224,138,.35);background:rgba(53,224,138,.07)}
 .info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:110px}
 .info div{border-top:1px solid var(--line);padding-top:16px}
 .info small{display:block;color:var(--muted);font-size:13px;margin-bottom:4px}

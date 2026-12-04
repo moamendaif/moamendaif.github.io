@@ -80,7 +80,8 @@ def icon_tag(app, base, alt=""):
 def tags(app):
     t = "".join(f'<span class="tag">{e(p)}</span>' for p in app["platforms"])
     if app.get("status"):
-        t += f'<span class="status">{e(app["status"])}</span>'
+        cls = "status" if app["status"] == "Coming soon" else "status ok"
+        t += f'<span class="{cls}">{e(app["status"])}</span>'
     return f'<div class="tags">{t}</div>'
 
 
@@ -121,11 +122,11 @@ def build_app(site, app):
     base = "../../"
     features = "\n".join(f'      <div class="feature"><b>{e(f["title"])}</b><span>{e(f["text"])}</span></div>'
                          for f in app["features"])
+    wide = app.get("iconStyle") == "mac"
     if app["screenshots"]:
         shots = "\n".join(f'      <img src="{base}assets/apps/{e(app["slug"])}/{e(s)}" alt="{e(app["name"])} screenshot" loading="lazy">'
                           for s in app["screenshots"])
     else:
-        wide = app.get("iconStyle") == "mac"
         shots = "\n".join(f'      <div class="ph{" wide" if wide else ""}">Screenshot</div>' for _ in range(2 if wide else 4))
     if app["links"]:
         actions = "".join(f'<a class="btn{" primary" if i == 0 else ""}" href="{e(l["url"])}" target="_blank" rel="noopener">{e(l["label"])}</a>'
@@ -156,13 +157,13 @@ def build_app(site, app):
   </div>
 
   <div class="section-head"><h2>Screenshots</h2></div>
-  <div class="shots">
+  <div class="shots{' stack' if wide and app['screenshots'] else ''}">
 {shots}
   </div>
 
   <div class="info">
     <div><small>Platforms</small>{e(' · '.join(app['platforms']))}</div>
-    <div><small>Status</small>{e(app.get('status') or 'Available')}</div>
+    <div><small>{'Version' if app.get('version') else 'Status'}</small>{e(app.get('version') or app.get('status') or 'Available')}{(' · ' + e(app['requirements'])) if app.get('requirements') else ''}</div>
     <div><small>Support</small><a href="mailto:{e(site['email'])}?subject={e(app['name'])}">{e(site['email'])}</a></div>
   </div>
 </main>""" + footer(site)

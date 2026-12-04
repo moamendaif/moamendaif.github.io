@@ -7,14 +7,28 @@
     "avatar": "assets/avatar.jpg",
     "email": "moamendaif@gmail.com",
     "links": [
-      { "label": "Behance",   "url": "https://www.behance.net/moamendaif" },
-      { "label": "Dribbble",  "url": "https://dribbble.com/moamendaif" },
-      { "label": "Instagram", "url": "https://instagram.com/daif_studio1" },
-      { "label": "LinkedIn",  "url": "https://www.linkedin.com/in/moamen-daif-a7529123" },
-      { "label": "GitHub",    "url": "https://github.com/moamendaif" }
+      {
+        "label": "Behance",
+        "url": "https://www.behance.net/moamendaif"
+      },
+      {
+        "label": "Dribbble",
+        "url": "https://dribbble.com/moamendaif"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://instagram.com/daif_studio1"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/moamen-daif-a7529123"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/moamendaif"
+      }
     ]
   },
-
   "apps": [
     {
       "slug": "asl-al-tilawa",
@@ -24,15 +38,38 @@
       "icon": "icon.png",
       "iconStyle": "ios",
       "accent": "#1AA3A8",
-      "platforms": ["iPhone", "Mac", "Android", "Windows"],
+      "platforms": [
+        "iPhone",
+        "Mac",
+        "Android",
+        "Windows"
+      ],
       "status": "Coming soon",
       "features": [
-        { "title": "Reciter radio", "text": "Each reciter is a station that starts at a random point and continues in Mushaf order." },
-        { "title": "Cairo Quran Radio, live", "text": "The live broadcast with today's full programme schedule." },
-        { "title": "Original recordings", "text": "Clean, echo-free original recordings." },
-        { "title": "Listen offline", "text": "Download any surah or a full recitation and listen without a connection." },
-        { "title": "Background playback", "text": "Keeps playing on the lock screen and in the background." },
-        { "title": "Light and dark", "text": "A calm interface that follows your system appearance." }
+        {
+          "title": "Reciter radio",
+          "text": "Each reciter is a station that starts at a random point and continues in Mushaf order."
+        },
+        {
+          "title": "Cairo Quran Radio, live",
+          "text": "The live broadcast with today's full programme schedule."
+        },
+        {
+          "title": "Original recordings",
+          "text": "Clean, echo-free original recordings."
+        },
+        {
+          "title": "Listen offline",
+          "text": "Download any surah or a full recitation and listen without a connection."
+        },
+        {
+          "title": "Background playback",
+          "text": "Keeps playing on the lock screen and in the background."
+        },
+        {
+          "title": "Light and dark",
+          "text": "A calm interface that follows your system appearance."
+        }
       ],
       "screenshots": [],
       "links": []
@@ -45,15 +82,35 @@
       "icon": "icon.png",
       "iconStyle": "mac",
       "accent": "#2B6BFF",
-      "platforms": ["Mac"],
+      "platforms": [
+        "Mac"
+      ],
       "status": "Coming soon",
       "features": [
-        { "title": "Real pages", "text": "All 604 pages of the printed Mushaf." },
-        { "title": "Natural page turns", "text": "A smooth page curl in both directions, by drag or arrow keys." },
-        { "title": "Surah strip", "text": "See where you are and jump to any surah in one click." },
-        { "title": "Go to anywhere", "text": "Jump straight to a surah, juz or page number." },
-        { "title": "Bookmarks", "text": "Keep separate places for reading and memorization." },
-        { "title": "Works offline", "text": "Everything is inside the app, no connection needed." }
+        {
+          "title": "Real pages",
+          "text": "All 604 pages of the printed Mushaf."
+        },
+        {
+          "title": "Natural page turns",
+          "text": "A smooth page curl in both directions, by drag or arrow keys."
+        },
+        {
+          "title": "Surah strip",
+          "text": "See where you are and jump to any surah in one click."
+        },
+        {
+          "title": "Go to anywhere",
+          "text": "Jump straight to a surah, juz or page number."
+        },
+        {
+          "title": "Bookmarks",
+          "text": "Keep separate places for reading and memorization."
+        },
+        {
+          "title": "Works offline",
+          "text": "Everything is inside the app, no connection needed."
+        }
       ],
       "screenshots": [],
       "links": []
@@ -66,18 +123,52 @@
       "icon": "icon.png",
       "iconStyle": "mac",
       "accent": "#8A4DFF",
-      "platforms": ["Mac"],
-      "status": "Coming soon",
-      "features": [
-        { "title": "Live speed in the menu bar", "text": "Upload and download speeds with a meter, bars or wave graph." },
-        { "title": "Per-app traffic", "text": "See which apps are using the network, live." },
-        { "title": "One-click control", "text": "Pause, resume or quit any app straight from the list." },
-        { "title": "Usage history", "text": "Today's and this month's usage, plus the top apps." },
-        { "title": "Light and dark", "text": "Auto, light or dark appearance." },
-        { "title": "Launch at login", "text": "Starts quietly with your Mac." }
+      "platforms": [
+        "Mac"
       ],
-      "screenshots": [],
-      "links": []
+      "status": "Free",
+      "features": [
+        {
+          "title": "Live speed in the menu bar",
+          "text": "Upload and download speeds with a meter, bars or wave graph, or just the numbers."
+        },
+        {
+          "title": "Per-app traffic",
+          "text": "See which apps are using the network right now, and how fast."
+        },
+        {
+          "title": "One-click control",
+          "text": "Pause, resume or quit any app straight from the list."
+        },
+        {
+          "title": "Usage history",
+          "text": "Today's and this month's usage, plus the top apps of the day."
+        },
+        {
+          "title": "Private by design",
+          "text": "No account, no analytics. Your data never leaves your Mac."
+        },
+        {
+          "title": "Light, dark or auto",
+          "text": "Follows your Mac, and launches quietly at login."
+        }
+      ],
+      "screenshots": [
+        "popovers.png",
+        "menubar.png"
+      ],
+      "links": [
+        {
+          "label": "Download for Mac",
+          "url": "https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch.dmg"
+        },
+        {
+          "label": "View on GitHub",
+          "url": "https://github.com/moamendaif/NetWatch"
+        }
+      ],
+      "version": "1.0",
+      "requirements": "macOS 13+ · Apple Silicon"
     }
   ]
 }
