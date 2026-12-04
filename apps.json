@@ -1,0 +1,83 @@
+{
+  "site": {
+    "name": "Moamen Daif",
+    "title": "Designer & App Developer",
+    "bio": "Graphic designer and app developer. For over a decade I've crafted brand identities, logos and Arabic typography, and I founded Daif Studio. I believe good design is a clear idea before it is a beautiful shape, and I love making life simpler with tools that are easy and fast. Today I bring that same care to apps I design and build myself.",
+    "url": "https://moamendaif.github.io",
+    "avatar": "assets/avatar.jpg",
+    "email": "moamendaif@gmail.com",
+    "links": [
+      { "label": "Behance",   "url": "https://www.behance.net/moamendaif" },
+      { "label": "Dribbble",  "url": "https://dribbble.com/moamendaif" },
+      { "label": "Instagram", "url": "https://instagram.com/daif_studio1" },
+      { "label": "LinkedIn",  "url": "https://www.linkedin.com/in/moamen-daif-a7529123" },
+      { "label": "GitHub",    "url": "https://github.com/moamendaif" }
+    ]
+  },
+
+  "apps": [
+    {
+      "slug": "asl-al-tilawa",
+      "name": "Asl Al-Tilawa",
+      "tagline": "A Quran radio with the great reciters, in pure original recordings.",
+      "description": "Asl Al-Tilawa turns the great reciters into radio stations. Open a reciter and the recitation starts from a random point in the Mushaf, then flows on in order, just like tuning in to a live station. It also brings Cairo Quran Radio live, with today's schedule.",
+      "icon": "icon.png",
+      "iconStyle": "ios",
+      "accent": "#1AA3A8",
+      "platforms": ["iPhone", "Mac", "Android", "Windows"],
+      "status": "Coming soon",
+      "features": [
+        { "title": "Reciter radio", "text": "Each reciter is a station that starts at a random point and continues in Mushaf order." },
+        { "title": "Cairo Quran Radio, live", "text": "The live broadcast with today's full programme schedule." },
+        { "title": "Original recordings", "text": "Clean, echo-free original recordings." },
+        { "title": "Listen offline", "text": "Download any surah or a full recitation and listen without a connection." },
+        { "title": "Background playback", "text": "Keeps playing on the lock screen and in the background." },
+        { "title": "Light and dark", "text": "A calm interface that follows your system appearance." }
+      ],
+      "screenshots": [],
+      "links": []
+    },
+    {
+      "slug": "musahf",
+      "name": "Musahf",
+      "tagline": "A Mac Mushaf with real pages, natural page turns and bookmarks.",
+      "description": "Musahf brings the printed Mushaf to the Mac: real page images laid out as right-to-left spreads, with a page curl that feels like turning paper, quick jumps to any surah, juz or page, and bookmarks for reading and memorization.",
+      "icon": "icon.png",
+      "iconStyle": "mac",
+      "accent": "#2B6BFF",
+      "platforms": ["Mac"],
+      "status": "Coming soon",
+      "features": [
+        { "title": "Real pages", "text": "All 604 pages of the printed Mushaf." },
+        { "title": "Natural page turns", "text": "A smooth page curl in both directions, by drag or arrow keys." },
+        { "title": "Surah strip", "text": "See where you are and jump to any surah in one click." },
+        { "title": "Go to anywhere", "text": "Jump straight to a surah, juz or page number." },
+        { "title": "Bookmarks", "text": "Keep separate places for reading and memorization." },
+        { "title": "Works offline", "text": "Everything is inside the app, no connection needed." }
+      ],
+      "screenshots": [],
+      "links": []
+    },
+    {
+      "slug": "netwatch",
+      "name": "NetWatch",
+      "tagline": "Live network speed and the apps using it, right in your menu bar.",
+      "description": "NetWatch is a small menu bar app that shows your live upload and download speed, and exactly which apps are using the network. Pause or quit any app in one click, and see how much data you used today and this month.",
+      "icon": "icon.png",
+      "iconStyle": "mac",
+      "accent": "#8A4DFF",
+      "platforms": ["Mac"],
+      "status": "Coming soon",
+      "features": [
+        { "title": "Live speed in the menu bar", "text": "Upload and download speeds with a meter, bars or wave graph." },
+        { "title": "Per-app traffic", "text": "See which apps are using the network, live." },
+        { "title": "One-click control", "text": "Pause, resume or quit any app straight from the list." },
+        { "title": "Usage history", "text": "Today's and this month's usage, plus the top apps." },
+        { "title": "Light and dark", "text": "Auto, light or dark appearance." },
+        { "title": "Launch at login", "text": "Starts quietly with your Mac." }
+      ],
+      "screenshots": [],
+      "links": []
+    }
+  ]
+}
