@@ -75,45 +75,65 @@
       "links": []
     },
     {
-      "slug": "musahf",
-      "name": "Musahf",
-      "tagline": "A Mac Mushaf with real pages, natural page turns and bookmarks.",
-      "description": "Musahf brings the printed Mushaf to the Mac: real page images laid out as right-to-left spreads, with a page curl that feels like turning paper, quick jumps to any surah, juz or page, and bookmarks for reading and memorization.",
+      "slug": "musahf-tajweed",
+      "name": "Musahf Tajweed",
+      "tagline": "The color-coded Tajweed Mushaf on your Mac, with real page turns.",
+      "description": "Musahf Tajweed brings the printed Tajweed Mushaf to your Mac. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.",
       "icon": "icon.png",
       "iconStyle": "mac",
       "accent": "#2B6BFF",
       "platforms": [
         "Mac"
       ],
-      "status": "Coming soon",
+      "status": "Free",
       "features": [
         {
-          "title": "Real pages",
-          "text": "All 604 pages of the printed Mushaf."
+          "title": "The full Tajweed Mushaf",
+          "text": "All 604 pages, with the Tajweed rules marked in color."
         },
         {
           "title": "Natural page turns",
-          "text": "A smooth page curl in both directions, by drag or arrow keys."
+          "text": "A smooth page curl in both directions, by dragging a corner or with the arrow keys."
         },
         {
           "title": "Surah strip",
-          "text": "See where you are and jump to any surah in one click."
+          "text": "All 114 surahs along the top. See where you are and jump in one click."
         },
         {
-          "title": "Go to anywhere",
-          "text": "Jump straight to a surah, juz or page number."
+          "title": "Go anywhere",
+          "text": "Surah, juz and page menus, plus search by surah name or page number."
         },
         {
           "title": "Bookmarks",
-          "text": "Keep separate places for reading and memorization."
+          "text": "Save as many places as you like for reading and memorization."
         },
         {
           "title": "Works offline",
-          "text": "Everything is inside the app, no connection needed."
+          "text": "Everything is inside the app, in light or dark, with nothing sent anywhere."
         }
       ],
-      "screenshots": [],
-      "links": []
+      "screenshots": [
+        "window.jpg",
+        "page-turn.jpg"
+      ],
+      "install": [
+        "Download Musahf-Tajweed.dmg (about 350 MB) and open it.",
+        "Drag Musahf Tajweed onto the Applications folder.",
+        "Open Musahf Tajweed from Applications or Launchpad.",
+        "The first time, macOS may say it can't verify the developer. Click Done, then open System Settings → Privacy & Security, scroll down and click Open Anyway next to Musahf Tajweed. You only do this once."
+      ],
+      "links": [
+        {
+          "label": "Download for Mac",
+          "url": "https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg"
+        },
+        {
+          "label": "View on GitHub",
+          "url": "https://github.com/moamendaif/Musahf-Tajweed"
+        }
+      ],
+      "version": "1.2",
+      "requirements": "macOS 14+ · Apple Silicon & Intel"
     },
     {
       "slug": "netwatch",

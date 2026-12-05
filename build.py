@@ -133,6 +133,15 @@ def build_app(site, app):
                           for i, l in enumerate(app["links"]))
     else:
         actions = f'<span class="btn disabled">{e(app.get("status") or "Coming soon")}</span>'
+    install = ""
+    if app.get("install"):
+        steps = "\n".join(f"      <li>{e(step)}</li>" for step in app["install"])
+        install = f"""
+  <div class="section-head"><h2>How to install</h2></div>
+  <ol class="steps">
+{steps}
+  </ol>
+"""
     url = f"{site['url']}/apps/{app['slug']}/"
     page = head(f"{app['name']} — {site['name']}", app["tagline"], url,
                 f"{site['url']}/assets/apps/{app['slug']}/{app['icon']}", base)
@@ -160,7 +169,7 @@ def build_app(site, app):
   <div class="shots{' stack' if wide and app['screenshots'] else ''}">
 {shots}
   </div>
-
+{install}
   <div class="info">
     <div><small>Platforms</small>{e(' · '.join(app['platforms']))}</div>
     <div><small>{'Version' if app.get('version') else 'Status'}</small>{e(app.get('version') or app.get('status') or 'Available')}{(' · ' + e(app['requirements'])) if app.get('requirements') else ''}</div>
