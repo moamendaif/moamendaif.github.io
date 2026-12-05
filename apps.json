@@ -207,25 +207,16 @@
         "name": "InstaPay",
         "region": "Egypt",
         "text": "Send any amount instantly to my bank account in Egypt, free of charge.",
-        "handle": "",
-        "url": "",
-        "button": "Open InstaPay",
+        "handle": "moamendaif@instapay",
+        "url": "https://ipn.eg/S/moamendaif/instapay/4Xdpg7",
+        "button": "Send with InstaPay",
         "accent": "#8B3FD9"
-      },
-      {
-        "id": "paypal",
-        "name": "PayPal",
-        "region": "Worldwide",
-        "text": "Pay with your PayPal balance or any debit or credit card. No PayPal account needed.",
-        "url": "",
-        "button": "Support with PayPal",
-        "accent": "#1F6FEB"
       },
       {
         "id": "github",
         "name": "GitHub Sponsors",
         "region": "Worldwide",
-        "text": "Back me one time or every month with your GitHub account. GitHub takes no fees.",
+        "text": "Pay by card from anywhere, one time or every month. You only need a free GitHub account, and GitHub takes no fees.",
         "url": "https://github.com/sponsors/moamendaif",
         "button": "Sponsor on GitHub",
         "accent": "#DB61A2"
