@@ -81,7 +81,7 @@
       "description": "Musahf Tajweed brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.",
       "icon": "icon.png",
       "iconStyle": "mac",
-      "accent": "#2B6BFF",
+      "accent": "#C9A227",
       "platforms": [
         "Mac",
         "Windows"
@@ -147,7 +147,7 @@
           "url": "https://github.com/moamendaif/Musahf-Tajweed"
         }
       ],
-      "version": "1.2",
+      "version": "1.2.1",
       "requirements": "macOS 14+ · Apple Silicon & Intel · Windows 11 (64-bit)"
     },
     {
