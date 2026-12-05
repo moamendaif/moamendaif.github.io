@@ -190,5 +190,67 @@
       "version": "1.0",
       "requirements": "macOS 13+ · Apple Silicon"
     }
-  ]
+  ],
+  "support": {
+    "title": "Support my work",
+    "intro": "My apps are free, with no ads and no tracking. If one of them made your day a little easier, you can help me keep them updated and build new ones. Any amount means a lot.",
+    "methods": [
+      {
+        "id": "instapay",
+        "name": "InstaPay",
+        "region": "Egypt",
+        "text": "Send any amount instantly to my bank account in Egypt, free of charge.",
+        "handle": "",
+        "url": "",
+        "button": "Open InstaPay",
+        "accent": "#8B3FD9"
+      },
+      {
+        "id": "paypal",
+        "name": "PayPal",
+        "region": "Worldwide",
+        "text": "Pay with your PayPal balance or any debit or credit card. No PayPal account needed.",
+        "url": "",
+        "button": "Support with PayPal",
+        "accent": "#1F6FEB"
+      },
+      {
+        "id": "github",
+        "name": "GitHub Sponsors",
+        "region": "Worldwide",
+        "text": "Back me one time or every month with your GitHub account. GitHub takes no fees.",
+        "url": "https://github.com/sponsors/moamendaif",
+        "button": "Sponsor on GitHub",
+        "accent": "#DB61A2"
+      }
+    ],
+    "uses": [
+      {
+        "title": "Updates and new apps",
+        "text": "More time to fix, improve and build new tools."
+      },
+      {
+        "title": "App Store and Google Play",
+        "text": "Developer accounts so apps can be signed and published in the stores."
+      },
+      {
+        "title": "Free for everyone",
+        "text": "Keeping every app free, with no ads, for people who can't pay."
+      }
+    ],
+    "free": [
+      {
+        "title": "Share an app",
+        "text": "Tell a friend who might find it useful."
+      },
+      {
+        "title": "Star it on GitHub",
+        "text": "It helps more people find the apps."
+      },
+      {
+        "title": "Send feedback",
+        "text": "Ideas and bug reports make the apps better."
+      }
+    ]
+  }
 }

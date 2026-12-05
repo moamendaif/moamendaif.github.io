@@ -18,6 +18,14 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">')
 
 
+ICONS = {
+    "heart": '<path d="M12 20.5s-7.5-4.6-9.4-9.3C1.3 7.9 3.5 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.5 0 5.7 3.4 4.4 6.7-1.9 4.7-9.4 9.3-9.4 9.3z" fill="currentColor"/>',
+    "instapay": '<path d="M13.5 2.5 5 13.5h6l-1.5 8 8.5-11h-6z" fill="currentColor"/>',
+    "paypal": '<rect x="2.5" y="5" width="19" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 9.5h19" stroke="currentColor" stroke-width="2.4"/><path d="M6 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    "github": '<path d="M12 20.5s-7.5-4.6-9.4-9.3C1.3 7.9 3.5 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.5 0 5.7 3.4 4.4 6.7-1.9 4.7-9.4 9.3-9.4 9.3z" fill="currentColor"/>',
+}
+
+
 def e(text):
     return html.escape(str(text), quote=True)
 
@@ -50,7 +58,8 @@ def nav(site, base, home):
   <a class="brand" href="{base}"><span class="dot"></span><span>{e(site['name'])}</span></a>
   <nav class="nav-links">
     <a href="{apps_href}">Apps</a>
-    <a href="#contact">Contact</a>
+    <a class="nav-contact" href="#contact">Contact</a>
+    <a class="nav-support" href="{base}support/"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS['heart']}</svg>Support</a>
   </nav>
 </div></header>"""
 
@@ -181,6 +190,76 @@ def build_app(site, app):
     (out / "index.html").write_text(page, encoding="utf-8")
 
 
+def build_support(site, support):
+    base = "../"
+
+    def method(m):
+        handle = ""
+        if m.get("handle"):
+            handle = (f'<div class="handle"><code>{e(m["handle"])}</code>'
+                      f'<button type="button" class="copy-btn" data-copy="{e(m["handle"])}">Copy</button></div>')
+        if m.get("url"):
+            action = f'<a class="btn primary" href="{e(m["url"])}" target="_blank" rel="noopener">{e(m["button"])}</a>'
+        elif not handle:
+            action = '<span class="btn disabled">Coming soon</span>'
+        else:
+            action = ""
+        return f"""      <article class="pay" style="--c:{e(m['accent'])}">
+        <div class="pay-top">
+          <span class="pay-icon"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[m['id']]}</svg></span>
+          <span class="tag">{e(m['region'])}</span>
+        </div>
+        <h3>{e(m['name'])}</h3>
+        <p>{e(m['text'])}</p>
+        {handle}
+        <div class="pay-action">{action}</div>
+      </article>"""
+
+    def items(rows, cls):
+        return "\n".join(f'      <div class="{cls}"><b>{e(r["title"])}</b><span>{e(r["text"])}</span></div>' for r in rows)
+
+    methods = "\n".join(method(m) for m in support["methods"])
+    page = head(f"{support['title']} — {site['name']}", support["intro"], f"{site['url']}/support/",
+                f"{site['url']}/{site['avatar']}", base)
+    page += '\n<div class="glow support"></div>' + nav(site, base, False) + f"""
+<main class="wrap">
+  <section class="support-hero">
+    <span class="heart"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS['heart']}</svg></span>
+    <h1>{e(support['title'])}</h1>
+    <p class="bio">{e(support['intro'])}</p>
+  </section>
+
+  <div class="pay-grid">
+{methods}
+  </div>
+
+  <div class="section-head"><h2>Where it goes</h2></div>
+  <div class="features">
+{items(support['uses'], 'feature')}
+  </div>
+
+  <div class="section-head"><h2>Free ways to help</h2></div>
+  <div class="features free">
+{items(support['free'], 'feature')}
+  </div>
+
+  <p class="thanks">Thank you for being part of this. &mdash; {e(site['name'])}</p>
+</main>
+<script>
+document.querySelectorAll('.copy-btn').forEach(function (b) {{
+  b.addEventListener('click', function () {{
+    navigator.clipboard.writeText(b.dataset.copy).then(function () {{
+      b.textContent = 'Copied';
+      setTimeout(function () {{ b.textContent = 'Copy'; }}, 1600);
+    }});
+  }});
+}});
+</script>""" + footer(site)
+    out = ROOT / "support"
+    out.mkdir(exist_ok=True)
+    (out / "index.html").write_text(page, encoding="utf-8")
+
+
 def main():
     data = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
     site, apps = data["site"], data["apps"]
@@ -191,7 +270,9 @@ def main():
     build_home(site, apps)
     for app in apps:
         build_app(site, app)
-    print(f"built index.html + {len(apps)} app pages")
+    if data.get("support"):
+        build_support(site, data["support"])
+    print(f"built index.html + {len(apps)} app pages" + (" + support page" if data.get("support") else ""))
 
 
 if __name__ == "__main__":

@@ -114,3 +114,38 @@ footer{border-top:1px solid var(--line);padding:70px 0}
 .steps{list-style:none;counter-reset:step;display:grid;gap:14px;max-width:820px;margin-bottom:90px}
 .steps li{counter-increment:step;position:relative;padding:18px 22px 18px 66px;border:1px solid var(--line);background:var(--card);border-radius:18px;color:var(--soft);font-size:16px}
 .steps li::before{content:counter(step);position:absolute;left:20px;top:16px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;color:#fff;background:var(--accent);box-shadow:0 0 14px var(--accent)}
+
+/* support */
+.nav-support{display:inline-flex;align-items:center;gap:7px;color:#fff!important;border:1px solid rgba(255,59,92,.45);background:rgba(255,59,92,.08);border-radius:999px;padding:6px 14px 6px 12px}
+.nav-support svg{width:14px;height:14px;color:var(--red)}
+.nav-support:hover{background:rgba(255,59,92,.16);border-color:var(--red)}
+.glow.support::before{opacity:.5}
+.support-hero{position:relative;z-index:2;text-align:center;padding:72px 0 70px}
+.support-hero .heart{width:76px;height:76px;margin:0 auto 26px;border-radius:24px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--red),#B13DFF 60%,var(--blue));box-shadow:0 22px 50px -14px rgba(255,59,92,.7)}
+.support-hero .heart svg{width:36px;height:36px}
+.support-hero h1{font-size:72px}
+.pay-grid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:100px}
+.pay{position:relative;border:1px solid var(--line);background:var(--card);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.pay::before{content:"";position:absolute;inset:-60% -30% auto -30%;height:200px;background:radial-gradient(closest-side,var(--c),transparent);opacity:.28;pointer-events:none}
+.pay > *{position:relative}
+.pay-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.pay-icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;background:var(--c);box-shadow:0 14px 30px -10px var(--c)}
+.pay-icon svg{width:26px;height:26px}
+.pay h3{font-size:24px;font-weight:700}
+.pay p{color:var(--muted);font-size:15.5px;flex:1}
+.handle{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px dashed rgba(255,255,255,.2);border-radius:14px;padding:8px 8px 8px 14px;background:rgba(0,0,0,.25)}
+.handle code{font-family:inherit;font-size:16px;font-weight:600;overflow-wrap:anywhere}
+.copy-btn{font:inherit;font-size:13px;font-weight:600;color:#fff;background:rgba(255,255,255,.1);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}
+.copy-btn:hover{border-color:rgba(255,255,255,.35)}
+.pay-action{margin-top:6px}
+.pay-action .btn{width:100%;justify-content:center}
+.pay-action:empty{display:none}
+.thanks{text-align:center;color:var(--soft);font-size:18px;margin:-20px 0 100px}
+@media (max-width:900px){
+  .pay-grid{grid-template-columns:1fr}
+  .support-hero h1{font-size:52px}
+  .nav-links{gap:16px}
+}
+.brand{white-space:nowrap}
+.dot{flex:none}
+@media (max-width:520px){.nav-links a.nav-contact{display:none}}
