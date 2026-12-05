@@ -144,13 +144,20 @@ def build_app(site, app):
         actions = f'<span class="btn disabled">{e(app.get("status") or "Coming soon")}</span>'
     install = ""
     if app.get("install"):
-        steps = "\n".join(f"      <li>{e(step)}</li>" for step in app["install"])
-        install = f"""
-  <div class="section-head"><h2>How to install</h2></div>
-  <ol class="steps">
+        # A list of steps, or {"Mac": [...], "Windows": [...]} for apps on more than one platform.
+        groups = app["install"] if isinstance(app["install"], dict) else {"": app["install"]}
+        blocks = ""
+        for platform, items in groups.items():
+            steps = "\n".join(f"      <li>{e(step)}</li>" for step in items)
+            title = f'\n  <h3 class="steps-title">{e(platform)}</h3>' if platform else ""
+            last = " last" if platform == list(groups)[-1] else ""
+            blocks += f"""{title}
+  <ol class="steps{'' if len(groups) == 1 else ' grouped' + last}">
 {steps}
   </ol>
 """
+        install = f"""
+  <div class="section-head"><h2>How to install</h2></div>{blocks}"""
     url = f"{site['url']}/apps/{app['slug']}/"
     page = head(f"{app['name']} — {site['name']}", app["tagline"], url,
                 f"{site['url']}/assets/apps/{app['slug']}/{app['icon']}", base)

@@ -77,13 +77,14 @@
     {
       "slug": "musahf-tajweed",
       "name": "Musahf Tajweed",
-      "tagline": "The color-coded Tajweed Mushaf on your Mac, with real page turns.",
-      "description": "Musahf Tajweed brings the printed Tajweed Mushaf to your Mac. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.",
+      "tagline": "The color-coded Tajweed Mushaf for Mac and Windows, with real page turns.",
+      "description": "Musahf Tajweed brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.",
       "icon": "icon.png",
       "iconStyle": "mac",
       "accent": "#2B6BFF",
       "platforms": [
-        "Mac"
+        "Mac",
+        "Windows"
       ],
       "status": "Free",
       "features": [
@@ -114,18 +115,32 @@
       ],
       "screenshots": [
         "window.jpg",
-        "page-turn.jpg"
+        "windows.jpg",
+        "page-turn.jpg",
+        "windows-light.jpg"
       ],
-      "install": [
-        "Download Musahf-Tajweed.dmg (about 350 MB) and open it.",
-        "Drag Musahf Tajweed onto the Applications folder.",
-        "Open Musahf Tajweed from Applications or Launchpad.",
-        "The first time, macOS may say it can't verify the developer. Click Done, then open System Settings → Privacy & Security, scroll down and click Open Anyway next to Musahf Tajweed. You only do this once."
-      ],
+      "install": {
+        "Mac": [
+          "Download Musahf-Tajweed.dmg (about 350 MB) and open it.",
+          "Drag Musahf Tajweed onto the Applications folder.",
+          "Open Musahf Tajweed from Applications or Launchpad.",
+          "The first time, macOS may say it can't verify the developer. Click Done, then open System Settings → Privacy & Security, scroll down and click Open Anyway next to Musahf Tajweed. You only do this once."
+        ],
+        "Windows": [
+          "Download Musahf-Tajweed-Setup.exe (about 400 MB) and open it.",
+          "If Windows shows “Windows protected your PC”, click More info, then Run anyway. This appears because the app is new and not yet signed with a paid certificate.",
+          "Click Yes to let the installer make changes, choose whether you want a desktop shortcut, and click Install.",
+          "Open Musahf Tajweed from the Start menu."
+        ]
+      },
       "links": [
         {
           "label": "Download for Mac",
           "url": "https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg"
+        },
+        {
+          "label": "Download for Windows",
+          "url": "https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe"
         },
         {
           "label": "View on GitHub",
@@ -133,7 +148,7 @@
         }
       ],
       "version": "1.2",
-      "requirements": "macOS 14+ · Apple Silicon & Intel"
+      "requirements": "macOS 14+ · Apple Silicon & Intel · Windows 11 (64-bit)"
     },
     {
       "slug": "netwatch",
