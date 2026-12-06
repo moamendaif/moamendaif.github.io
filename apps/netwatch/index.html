@@ -33,6 +33,7 @@
       <h1>NetWatch</h1>
       <p class="tagline">Live network speed and the apps using it, right next to your clock. For Mac and Windows.</p>
       <div class="actions"><a class="btn primary" href="https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch.dmg" target="_blank" rel="noopener">Download for Mac</a><a class="btn" href="https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch-Setup.exe" target="_blank" rel="noopener">Download for Windows</a><a class="btn" href="https://github.com/moamendaif/NetWatch" target="_blank" rel="noopener">View on GitHub</a></div>
+      <div class="downloads" data-repo="moamendaif/NetWatch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>76</b> <span>downloads</span></div>
     </div>
   </section>
 
@@ -62,6 +63,33 @@
     <div><small>Support</small><a href="mailto:moamendaif@gmail.com?subject=NetWatch">moamendaif@gmail.com</a></div>
   </div>
 </main>
+<script>
+(function () {
+  var box = document.querySelector('.downloads[data-repo]');
+  if (!box) return;
+  var key = 'dl:' + box.dataset.repo;
+  function show(n) {
+    box.querySelector('b').textContent = n.toLocaleString('en-US');
+    box.querySelector('span').textContent = n === 1 ? 'download' : 'downloads';
+    box.hidden = false;
+  }
+  var cached = sessionStorage.getItem(key);
+  if (cached !== null) { show(+cached); return; }
+  fetch('https://api.github.com/repos/' + box.dataset.repo + '/releases?per_page=100')
+    .then(function (r) { if (!r.ok) throw r; return r.json(); })
+    .then(function (releases) {
+      var n = 0;
+      releases.forEach(function (rel) {
+        rel.assets.forEach(function (a) {
+          if (/\.(dmg|exe|msi|apk)$/i.test(a.name)) n += a.download_count;
+        });
+      });
+      sessionStorage.setItem(key, n);
+      show(n);
+    })
+    .catch(function () {});
+})();
+</script>
 <footer id="contact"><div class="wrap cta">
   <h2>Let's make something</h2>
   <a class="mail" href="mailto:moamendaif@gmail.com">moamendaif@gmail.com</a>

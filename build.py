@@ -10,6 +10,7 @@ Writes index.html and apps/<slug>/index.html. To add an app:
 """
 import html
 import json
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -24,6 +25,50 @@ ICONS = {
     "paypal": '<rect x="2.5" y="5" width="19" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 9.5h19" stroke="currentColor" stroke-width="2.4"/><path d="M6 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
     "github": '<path d="M12 20.5s-7.5-4.6-9.4-9.3C1.3 7.9 3.5 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.5 0 5.7 3.4 4.4 6.7-1.9 4.7-9.4 9.3-9.4 9.3z" fill="currentColor"/>',
 }
+
+
+INSTALLERS = (".dmg", ".exe", ".msi", ".apk")
+DOWNLOADS_JS = """<script>
+(function () {
+  var box = document.querySelector('.downloads[data-repo]');
+  if (!box) return;
+  var key = 'dl:' + box.dataset.repo;
+  function show(n) {
+    box.querySelector('b').textContent = n.toLocaleString('en-US');
+    box.querySelector('span').textContent = n === 1 ? 'download' : 'downloads';
+    box.hidden = false;
+  }
+  var cached = sessionStorage.getItem(key);
+  if (cached !== null) { show(+cached); return; }
+  fetch('https://api.github.com/repos/' + box.dataset.repo + '/releases?per_page=100')
+    .then(function (r) { if (!r.ok) throw r; return r.json(); })
+    .then(function (releases) {
+      var n = 0;
+      releases.forEach(function (rel) {
+        rel.assets.forEach(function (a) {
+          if (/\\.(dmg|exe|msi|apk)$/i.test(a.name)) n += a.download_count;
+        });
+      });
+      sessionStorage.setItem(key, n);
+      show(n);
+    })
+    .catch(function () {});
+})();
+</script>"""
+
+
+def download_count(repo):
+    """Downloads of installer files across all releases (not update files)."""
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases?per_page=100",
+                                     headers={"Accept": "application/vnd.github+json", "User-Agent": "portfolio-build"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            releases = json.load(r)
+        return sum(a["download_count"] for rel in releases for a in rel["assets"]
+                   if a["name"].lower().endswith(INSTALLERS))
+    except Exception as err:
+        print(f"  ({repo}: download count not fetched: {err})")
+        return None
 
 
 def e(text):
@@ -142,6 +187,15 @@ def build_app(site, app):
                           for i, l in enumerate(app["links"]))
     else:
         actions = f'<span class="btn disabled">{e(app.get("status") or "Coming soon")}</span>'
+    downloads, script = "", ""
+    if app.get("releases"):
+        n = download_count(app["releases"])
+        num = f"{n:,}" if n is not None else ""
+        word = "download" if n == 1 else "downloads"
+        downloads = (f'\n      <div class="downloads" data-repo="{e(app["releases"])}"{"" if n is not None else " hidden"}>'
+                     f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+                     f'<b>{num}</b> <span>{word}</span></div>')
+        script = "\n" + DOWNLOADS_JS
     install = ""
     if app.get("install"):
         # A list of steps, or {"Mac": [...], "Windows": [...]} for apps on more than one platform.
@@ -170,7 +224,7 @@ def build_app(site, app):
     <div>
       <h1>{e(app['name'])}</h1>
       <p class="tagline">{e(app['tagline'])}</p>
-      <div class="actions">{actions}</div>
+      <div class="actions">{actions}</div>{downloads}
     </div>
   </section>
 
@@ -191,7 +245,7 @@ def build_app(site, app):
     <div><small>{'Version' if app.get('version') else 'Status'}</small>{e(app.get('version') or app.get('status') or 'Available')}{(' · ' + e(app['requirements'])) if app.get('requirements') else ''}</div>
     <div><small>Support</small><a href="mailto:{e(site['email'])}?subject={e(app['name'])}">{e(site['email'])}</a></div>
   </div>
-</main>""" + footer(site)
+</main>""" + script + footer(site)
     out = ROOT / "apps" / app["slug"]
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(page, encoding="utf-8")

@@ -76,6 +76,7 @@
     },
     {
       "slug": "musahf-tajweed",
+      "releases": "moamendaif/Musahf-Tajweed",
       "name": "Musahf Tajweed",
       "tagline": "The color-coded Tajweed Mushaf for Mac and Windows, with real page turns.",
       "description": "Musahf Tajweed brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.",
@@ -152,6 +153,7 @@
     },
     {
       "slug": "netwatch",
+      "releases": "moamendaif/NetWatch",
       "name": "NetWatch",
       "tagline": "Live network speed and the apps using it, right next to your clock. For Mac and Windows.",
       "description": "NetWatch shows your live upload and download speed in the Mac menu bar or on the Windows taskbar, and exactly which apps are using the network. Pause or quit any app in one click, and see how much data you use each day, month and year.",

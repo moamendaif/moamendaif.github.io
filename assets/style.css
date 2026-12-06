@@ -151,3 +151,7 @@ footer{border-top:1px solid var(--line);padding:70px 0}
 .brand{white-space:nowrap}
 .dot{flex:none}
 @media (max-width:520px){.nav-links a.nav-contact{display:none}}
+.downloads{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:15px;color:var(--soft)}
+.downloads[hidden]{display:none}
+.downloads svg{width:18px;height:18px;color:var(--accent)}
+.downloads b{color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
