@@ -5,7 +5,8 @@
 
 Writes index.html and apps/<slug>/index.html. To add an app:
   1. put its icon (and screenshots) in assets/apps/<slug>/
-  2. add an entry to "apps" in apps.json
+  2. add an entry to "apps" in apps.json; if it ships on GitHub Releases,
+     add "releases": "moamendaif/<Repo>" to show its download count
   3. run this script
 """
 import html
