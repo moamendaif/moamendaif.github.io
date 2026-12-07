@@ -155,3 +155,11 @@ footer{border-top:1px solid var(--line);padding:70px 0}
 .downloads[hidden]{display:none}
 .downloads svg{width:18px;height:18px;color:var(--accent)}
 .downloads b{color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
+
+/* showcase: full-width images and looping videos, stacked as one presentation */
+.showcase{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#08080D;margin-bottom:90px;box-shadow:0 40px 120px rgba(0,0,0,.45)}
+.showcase>img,.showcase>video{display:block;width:100%;height:auto}
+.reveal{opacity:0;transform:translateY(48px) scale(.985);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:700px){.showcase{border-radius:16px;margin-bottom:60px}}

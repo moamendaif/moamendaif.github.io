@@ -39,6 +39,20 @@
 
   <p class="about">NetWatch shows your live upload and download speed in the Mac menu bar or on the Windows taskbar, and exactly which apps are using the network. Pause or quit any app in one click, and see how much data you use each day, month and year.</p>
 
+  <div class="section-head"><h2>A closer look</h2></div>
+  <div class="showcase">
+      <video class="reveal" src="../../assets/apps/netwatch/tour/00-brand.mp4" poster="../../assets/apps/netwatch/tour/00-brand.jpg" muted loop playsinline preload="metadata" aria-label="The NetWatch icon drawing itself: a shield, a Wi-Fi signal and a pulse line"></video>
+      <img class="reveal" src="../../assets/apps/netwatch/tour/00-brand-board.jpg" alt="The NetWatch icon: shield, signal and pulse, with the colour palette and type" loading="lazy">
+      <img class="reveal" src="../../assets/apps/netwatch/tour/01-hero.jpg" alt="NetWatch: live network speed, right next to your clock" loading="lazy">
+      <img class="reveal" src="../../assets/apps/netwatch/tour/02-menubar.jpg" alt="The speeds in the Mac menu bar and the quick-look panel" loading="lazy">
+      <img class="reveal" src="../../assets/apps/netwatch/tour/03-apps.jpg" alt="Every app on the network, with pause, resume and quit" loading="lazy">
+      <video class="reveal" src="../../assets/apps/netwatch/tour/04-live.mp4" poster="../../assets/apps/netwatch/tour/04-live.jpg" muted loop playsinline preload="metadata" aria-label="A close-up of the live meter filling up as traffic grows"></video>
+      <video class="reveal" src="../../assets/apps/netwatch/tour/05-usage.mp4" poster="../../assets/apps/netwatch/tour/05-usage.jpg" muted loop playsinline preload="metadata" aria-label="Usage history by day, month and year"></video>
+      <img class="reveal" src="../../assets/apps/netwatch/tour/06-windows.jpg" alt="NetWatch on Windows 11" loading="lazy">
+      <video class="reveal" src="../../assets/apps/netwatch/tour/07-windows-live.mp4" poster="../../assets/apps/netwatch/tour/07-windows-live.jpg" muted loop playsinline preload="metadata" aria-label="On Windows: hover the taskbar for a quick look, double-click to open everything"></video>
+      <video class="reveal" src="../../assets/apps/netwatch/tour/08-features.mp4" poster="../../assets/apps/netwatch/tour/08-features.jpg" muted loop playsinline preload="metadata" aria-label="Light and dark side by side, MB/s or Mbps, and more features"></video>
+  </div>
+
   <div class="section-head"><h2>Features</h2></div>
   <div class="features">
       <div class="feature"><b>Live speed next to the clock</b><span>In the Mac menu bar or on the Windows taskbar, with a meter, bars or wave graph, or just the numbers.</span></div>
@@ -49,13 +63,6 @@
       <div class="feature"><b>Updates by itself</b><span>New versions install quietly, and every update is signed and checked first.</span></div>
   </div>
 
-  <div class="section-head"><h2>Screenshots</h2></div>
-  <div class="shots stack">
-      <img src="../../assets/apps/netwatch/banner.png" alt="NetWatch screenshot" loading="lazy">
-      <img src="../../assets/apps/netwatch/mac.png" alt="NetWatch screenshot" loading="lazy">
-      <img src="../../assets/apps/netwatch/windows.png" alt="NetWatch screenshot" loading="lazy">
-      <img src="../../assets/apps/netwatch/styles.png" alt="NetWatch screenshot" loading="lazy">
-  </div>
 
   <div class="info">
     <div><small>Platforms</small>Mac · Windows</div>
@@ -63,6 +70,19 @@
     <div><small>Support</small><a href="mailto:moamendaif@gmail.com?subject=NetWatch">moamendaif@gmail.com</a></div>
   </div>
 </main>
+<script>
+(() => {
+  const items = document.querySelectorAll(".showcase .reveal");
+  const io = new IntersectionObserver(entries => {
+    for (const en of entries) {
+      const el = en.target;
+      if (en.isIntersecting) { el.classList.add("in"); if (el.tagName === "VIDEO") el.play().catch(() => {}); }
+      else if (el.tagName === "VIDEO") el.pause();
+    }
+  }, { threshold: 0.15 });
+  items.forEach(el => io.observe(el));
+})();
+</script>
 <script>
 (function () {
   var box = document.querySelector('.downloads[data-repo]');

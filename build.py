@@ -72,6 +72,21 @@ def download_count(repo):
         return None
 
 
+SHOWCASE_JS = """<script>
+(() => {
+  const items = document.querySelectorAll(".showcase .reveal");
+  const io = new IntersectionObserver(entries => {
+    for (const en of entries) {
+      const el = en.target;
+      if (en.isIntersecting) { el.classList.add("in"); if (el.tagName === "VIDEO") el.play().catch(() => {}); }
+      else if (el.tagName === "VIDEO") el.pause();
+    }
+  }, { threshold: 0.15 });
+  items.forEach(el => io.observe(el));
+})();
+</script>"""
+
+
 def e(text):
     return html.escape(str(text), quote=True)
 
@@ -175,6 +190,7 @@ def build_home(site, apps):
 
 def build_app(site, app):
     base = "../../"
+    downloads, script = "", ""
     features = "\n".join(f'      <div class="feature"><b>{e(f["title"])}</b><span>{e(f["text"])}</span></div>'
                          for f in app["features"])
     wide = app.get("iconStyle") == "mac"
@@ -183,12 +199,37 @@ def build_app(site, app):
                           for s in app["screenshots"])
     else:
         shots = "\n".join(f'      <div class="ph{" wide" if wide else ""}">Screenshot</div>' for _ in range(2 if wide else 4))
+    showcase = ""
+    if app.get("showcase"):
+        # Full-width images and looping videos (.mp4, with a .jpg poster of the same name),
+        # stacked with no gaps so they read as one continuous presentation.
+        folder = f'{base}assets/apps/{e(app["slug"])}/'
+        items = []
+        for s in app["showcase"]:
+            src, alt = (s["file"], s.get("alt", "")) if isinstance(s, dict) else (s, "")
+            alt = e(alt or f'{app["name"]}')
+            if src.endswith(".mp4"):
+                poster = src[:-4] + ".jpg"
+                items.append(f'      <video class="reveal" src="{folder}{e(src)}" poster="{folder}{e(poster)}" muted loop playsinline preload="metadata" aria-label="{alt}"></video>')
+            else:
+                items.append(f'      <img class="reveal" src="{folder}{e(src)}" alt="{alt}" loading="lazy">')
+        showcase = f"""
+  <div class="section-head"><h2>A closer look</h2></div>
+  <div class="showcase">
+{chr(10).join(items)}
+  </div>
+"""
+        script += "\n" + SHOWCASE_JS
+    shots_section = "" if showcase and not app["screenshots"] else f"""  <div class="section-head"><h2>Screenshots</h2></div>
+  <div class="shots{' stack' if wide and app['screenshots'] else ''}">
+{shots}
+  </div>
+"""
     if app["links"]:
         actions = "".join(f'<a class="btn{" primary" if i == 0 else ""}" href="{e(l["url"])}" target="_blank" rel="noopener">{e(l["label"])}</a>'
                           for i, l in enumerate(app["links"]))
     else:
         actions = f'<span class="btn disabled">{e(app.get("status") or "Coming soon")}</span>'
-    downloads, script = "", ""
     if app.get("releases"):
         n = download_count(app["releases"])
         num = f"{n:,}" if n is not None else ""
@@ -196,7 +237,7 @@ def build_app(site, app):
         downloads = (f'\n      <div class="downloads" data-repo="{e(app["releases"])}"{"" if n is not None else " hidden"}>'
                      f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
                      f'<b>{num}</b> <span>{word}</span></div>')
-        script = "\n" + DOWNLOADS_JS
+        script += "\n" + DOWNLOADS_JS
     install = ""
     if app.get("install"):
         # A list of steps, or {"Mac": [...], "Windows": [...]} for apps on more than one platform.
@@ -230,17 +271,13 @@ def build_app(site, app):
   </section>
 
   <p class="about">{e(app['description'])}</p>
-
+{showcase}
   <div class="section-head"><h2>Features</h2></div>
   <div class="features">
 {features}
   </div>
 
-  <div class="section-head"><h2>Screenshots</h2></div>
-  <div class="shots{' stack' if wide and app['screenshots'] else ''}">
-{shots}
-  </div>
-{install}
+{shots_section}{install}
   <div class="info">
     <div><small>Platforms</small>{e(' · '.join(app['platforms']))}</div>
     <div><small>{'Version' if app.get('version') else 'Status'}</small>{e(app.get('version') or app.get('status') or 'Available')}{(' · ' + e(app['requirements'])) if app.get('requirements') else ''}</div>

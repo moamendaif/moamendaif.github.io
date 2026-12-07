@@ -195,12 +195,7 @@
           "text": "New versions install quietly, and every update is signed and checked first."
         }
       ],
-      "screenshots": [
-        "banner.png",
-        "mac.png",
-        "windows.png",
-        "styles.png"
-      ],
+      "screenshots": [],
       "links": [
         {
           "label": "Download for Mac",
@@ -216,7 +211,49 @@
         }
       ],
       "version": "1.1.1",
-      "requirements": "macOS 13+ · Apple Silicon · Windows 11 (64-bit)"
+      "requirements": "macOS 13+ · Apple Silicon · Windows 11 (64-bit)",
+      "showcase": [
+        {
+          "file": "tour/00-brand.mp4",
+          "alt": "The NetWatch icon drawing itself: a shield, a Wi-Fi signal and a pulse line"
+        },
+        {
+          "file": "tour/00-brand-board.jpg",
+          "alt": "The NetWatch icon: shield, signal and pulse, with the colour palette and type"
+        },
+        {
+          "file": "tour/01-hero.jpg",
+          "alt": "NetWatch: live network speed, right next to your clock"
+        },
+        {
+          "file": "tour/02-menubar.jpg",
+          "alt": "The speeds in the Mac menu bar and the quick-look panel"
+        },
+        {
+          "file": "tour/03-apps.jpg",
+          "alt": "Every app on the network, with pause, resume and quit"
+        },
+        {
+          "file": "tour/04-live.mp4",
+          "alt": "A close-up of the live meter filling up as traffic grows"
+        },
+        {
+          "file": "tour/05-usage.mp4",
+          "alt": "Usage history by day, month and year"
+        },
+        {
+          "file": "tour/06-windows.jpg",
+          "alt": "NetWatch on Windows 11"
+        },
+        {
+          "file": "tour/07-windows-live.mp4",
+          "alt": "On Windows: hover the taskbar for a quick look, double-click to open everything"
+        },
+        {
+          "file": "tour/08-features.mp4",
+          "alt": "Light and dark side by side, MB/s or Mbps, and more features"
+        }
+      ]
     }
   ],
   "support": {
