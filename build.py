@@ -359,6 +359,50 @@ document.querySelectorAll('.copy-btn').forEach(function (b) {{
     (out / "index.html").write_text(page, encoding="utf-8")
 
 
+def build_privacy(site, apps, policy):
+    """privacy/<slug>/ — one bilingual (English + Arabic) privacy policy per app."""
+    base = "../../"
+    app = next((a for a in apps if a["slug"] == policy["slug"]), None)
+
+    def part(lang, updated):
+        rows = "\n".join(f'      <div class="policy-item"><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></div>'
+                         for s in policy[lang]["sections"])
+        label = "Last updated" if lang == "en" else "آخر تحديث"
+        contact = "Questions?" if lang == "en" else "لديك سؤال؟"
+        rtl = ' dir="rtl"' if lang == "ar" else ""
+        return f"""  <section class="policy" lang="{lang}"{rtl}>
+    <p class="policy-summary">{e(policy[lang]['summary'])}</p>
+    <div class="policy-list">
+{rows}
+      <div class="policy-item"><h3>{contact}</h3><p><a href="mailto:{e(policy['email'])}">{e(policy['email'])}</a></p></div>
+    </div>
+    <p class="policy-date">{label}: {e(updated)}</p>
+  </section>"""
+
+    title = f"{policy['app']} Privacy Policy"
+    style = f' style="--accent:{e(app["accent"])}"' if app else ""
+    icon = icon_tag(app, base) if app else ""
+    page = head(f"{title} — {site['name']}", policy["en"]["summary"], f"{site['url']}/privacy/{policy['slug']}/",
+                f"{site['url']}/{site['avatar']}", base)
+    page = page.replace("<body>", f'<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&display=swap" rel="stylesheet">\n<body{style}>')
+    page += '\n<div class="glow app"></div>' + nav(site, base, False) + f"""
+<main class="wrap">
+  <section class="policy-hero">
+    {icon}
+    <h1>Privacy Policy</h1>
+    <p class="tagline">{e(policy['app'])} · <span lang="ar">سياسة الخصوصية — {e(policy['appAr'])}</span></p>
+    <div class="lang-switch"><a href="#en">English</a><a href="#ar" lang="ar">العربية</a></div>
+  </section>
+<div id="en"></div>
+{part('en', policy['updated'])}
+<div id="ar"></div>
+{part('ar', policy['updatedAr'])}
+</main>""" + footer(site)
+    out = ROOT / "privacy" / policy["slug"]
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(page, encoding="utf-8")
+
+
 def main():
     data = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
     site, apps = data["site"], data["apps"]
@@ -371,6 +415,8 @@ def main():
         build_app(site, app)
     if data.get("support"):
         build_support(site, data["support"])
+    for policy in data.get("privacy", []):
+        build_privacy(site, apps, policy)
     print(f"built index.html + {len(apps)} app pages" + (" + support page" if data.get("support") else ""))
 
 

@@ -309,5 +309,73 @@
         "text": "Ideas and bug reports make the apps better."
       }
     ]
-  }
+  },
+  "privacy": [
+    {
+      "slug": "asl-al-tilawa",
+      "app": "Asl Al-Tilawa",
+      "appAr": "أصل التلاوة",
+      "updated": "December 7, 2026",
+      "updatedAr": "٧ ديسمبر ٢٠٢٦",
+      "email": "apps@daifstudio.com",
+      "en": {
+        "summary": "Asl Al-Tilawa does not collect any personal data. There is no account, no ads, no analytics and no tracking.",
+        "sections": [
+          {
+            "title": "What stays on your phone",
+            "text": "Your favorites, downloaded surahs, recently played items and settings are saved only on your device. We cannot see them. Deleting the app deletes them."
+          },
+          {
+            "title": "The “listening now” counter",
+            "text": "While audio is playing, the app tells our counter that someone is listening, about every 90 seconds. It sends only two random numbers: one made each time the app opens, and one made each day. They do not include your name, account, device ID or location, and they cannot be linked from one day to the next. Nothing is sent while nothing is playing. Like any internet request, the server briefly sees your IP address; it is used only to stop abuse, is scrambled with a key that changes daily, and is never saved. We keep only daily totals."
+          },
+          {
+            "title": "Audio and the radio schedule",
+            "text": "Recitations, the live radio stream and the Cairo Quran Radio schedule are loaded from the servers that host them. Like any website, those servers receive the basic technical details of each request, such as your IP address. We do not send them anything about you."
+          },
+          {
+            "title": "Contacting us",
+            "text": "The “Contact us” button opens your own email app. We only receive what you choose to send, and we use it only to reply to you."
+          },
+          {
+            "title": "Children",
+            "text": "The app is suitable for all ages and collects no data from anyone, including children."
+          },
+          {
+            "title": "Changes",
+            "text": "If this policy ever changes, the new version will be posted on this page with a new date."
+          }
+        ]
+      },
+      "ar": {
+        "summary": "تطبيق أصل التلاوة لا يجمع أي بيانات شخصية. لا يوجد حساب، ولا إعلانات، ولا إحصائيات، ولا تتبّع.",
+        "sections": [
+          {
+            "title": "ما يبقى على هاتفك",
+            "text": "المفضلة والسور المحمّلة وآخر ما استمعت إليه والإعدادات تُحفظ على جهازك فقط، ولا نستطيع رؤيتها. وتُحذف كلها عند حذف التطبيق."
+          },
+          {
+            "title": "عدّاد «يستمعون الآن»",
+            "text": "أثناء التشغيل يُبلغ التطبيق العدّاد بأن هناك من يستمع، كل ٩٠ ثانية تقريبًا. يرسل رقمين عشوائيين فقط: واحد يُنشأ عند كل فتح للتطبيق، وآخر يتغيّر كل يوم. لا يحتويان على اسمك أو حسابك أو معرّف جهازك أو موقعك، ولا يمكن ربط يوم بيوم آخر. ولا يُرسل شيء ما دام لا يوجد تشغيل. وكأي اتصال بالإنترنت، يرى الخادم عنوان IP لحظيًا؛ ويُستخدم فقط لمنع إساءة الاستخدام، ويُشفَّر بمفتاح يتغيّر يوميًا، ولا يُحفظ أبدًا. ونحتفظ فقط بالأعداد اليومية الإجمالية."
+          },
+          {
+            "title": "التلاوات وجدول الإذاعة",
+            "text": "التلاوات والبث المباشر وجدول إذاعة القرآن الكريم من القاهرة تُحمَّل من الخوادم التي تستضيفها. وكأي موقع، تستقبل هذه الخوادم البيانات الفنية الأساسية لكل طلب مثل عنوان IP. ولا نرسل إليها أي شيء عنك."
+          },
+          {
+            "title": "التواصل معنا",
+            "text": "زر «تواصل معنا» يفتح تطبيق البريد الخاص بك. لا يصلنا إلا ما تختار إرساله، ونستخدمه فقط للرد عليك."
+          },
+          {
+            "title": "الأطفال",
+            "text": "التطبيق مناسب لكل الأعمار، ولا يجمع بيانات من أحد، بما في ذلك الأطفال."
+          },
+          {
+            "title": "التغييرات",
+            "text": "إذا تغيّرت هذه السياسة، ستُنشر النسخة الجديدة في هذه الصفحة بتاريخ جديد."
+          }
+        ]
+      }
+    }
+  ]
 }
