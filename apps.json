@@ -111,7 +111,11 @@
         },
         {
           "title": "Works offline",
-          "text": "Everything is inside the app, in light or dark, with nothing sent anywhere."
+          "text": "Everything is inside the app, in light or dark. Nothing about you is sent anywhere."
+        },
+        {
+          "title": "Updates by itself",
+          "text": "New versions download and install on their own, signed and checked first. You can turn this off in Settings."
         }
       ],
       "screenshots": [
@@ -148,7 +152,7 @@
           "url": "https://github.com/moamendaif/Musahf-Tajweed"
         }
       ],
-      "version": "1.2.1",
+      "version": "1.3",
       "requirements": "macOS 14+ · Apple Silicon & Intel · Windows 11 (64-bit)"
     },
     {
