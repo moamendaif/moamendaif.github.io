@@ -94,6 +94,10 @@
           "text": "All 604 pages, with the Tajweed rules marked in color."
         },
         {
+          "title": "HD pages",
+          "text": "Every page is high resolution, about 1280 × 2000 pixels, so colors and small marks stay sharp."
+        },
+        {
           "title": "Natural page turns",
           "text": "A smooth page curl in both directions, by dragging a corner or with the arrow keys."
         },
@@ -120,6 +124,7 @@
       ],
       "screenshots": [
         "window.jpg",
+        "hd-pages.jpg",
         "windows.jpg",
         "page-turn.jpg",
         "windows-light.jpg"
