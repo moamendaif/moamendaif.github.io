@@ -77,9 +77,9 @@
     {
       "slug": "musahf-tajweed",
       "releases": "moamendaif/Musahf-Tajweed",
-      "name": "Al-Mushaf Al-Mujawwad",
+      "name": "Mushaf Mujawwad",
       "tagline": "The color-coded Tajweed Mushaf for Mac and Windows, with real page turns.",
-      "description": "Al-Mushaf Al-Mujawwad (formerly Musahf Tajweed) brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.",
+      "description": "Mushaf Mujawwad (formerly Musahf Tajweed) brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.",
       "icon": "icon.png",
       "iconStyle": "mac",
       "accent": "#D8C29D",
@@ -132,15 +132,15 @@
       "install": {
         "Mac": [
           "Download Musahf-Tajweed.dmg (about 350 MB) and open it.",
-          "Drag Al-Mushaf Al-Mujawwad onto the Applications folder.",
-          "Open Al-Mushaf Al-Mujawwad from Applications or Launchpad.",
-          "The first time, macOS may say it can't verify the developer. Click Done, then open System Settings → Privacy & Security, scroll down and click Open Anyway next to Al-Mushaf Al-Mujawwad. You only do this once."
+          "Drag Mushaf Mujawwad onto the Applications folder.",
+          "Open Mushaf Mujawwad from Applications or Launchpad.",
+          "The first time, macOS may say it can't verify the developer. Click Done, then open System Settings → Privacy & Security, scroll down and click Open Anyway next to Mushaf Mujawwad. You only do this once."
         ],
         "Windows": [
           "Download Musahf-Tajweed-Setup.exe (about 400 MB) and open it.",
           "If Windows shows “Windows protected your PC”, click More info, then Run anyway. This appears because the app is new and not yet signed with a paid certificate.",
           "Click Yes to let the installer make changes, choose whether you want a desktop shortcut, and click Install.",
-          "Open Al-Mushaf Al-Mujawwad from the Start menu."
+          "Open Mushaf Mujawwad from the Start menu."
         ]
       },
       "links": [
@@ -157,7 +157,7 @@
           "url": "https://github.com/moamendaif/Musahf-Tajweed"
         }
       ],
-      "version": "1.4",
+      "version": "1.4.1",
       "requirements": "macOS 14+ · Apple Silicon & Intel · Windows 11 (64-bit)"
     },
     {
