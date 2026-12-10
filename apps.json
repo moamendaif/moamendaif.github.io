@@ -376,6 +376,73 @@
           }
         ]
       }
+    },
+    {
+      "slug": "mushaf-mujawwad",
+      "appSlug": "musahf-tajweed",
+      "app": "Mushaf Mujawwad",
+      "appAr": "المصحف المجود",
+      "updated": "December 10, 2026",
+      "updatedAr": "١٠ ديسمبر ٢٠٢٦",
+      "email": "apps@daifstudio.com",
+      "en": {
+        "summary": "Mushaf Mujawwad does not collect any personal data. There is no account, no ads, no analytics and no tracking.",
+        "sections": [
+          {
+            "title": "What stays on your phone",
+            "text": "Your last page, khatmas, chosen reciter, downloaded recitations and settings are saved only on your device. We cannot see them. Deleting the app deletes them."
+          },
+          {
+            "title": "Recitations",
+            "text": "When you listen or download, the recitation is loaded from the server that hosts it. Like any website, that server receives basic technical details of the request, such as your IP address, to send the audio. We send it nothing about you and keep no record of what you listen to."
+          },
+          {
+            "title": "Support payments",
+            "text": "Supporting the app is optional and unlocks nothing. Payments are made through Google Play or the App Store; we never see your card or payment details."
+          },
+          {
+            "title": "Notifications",
+            "text": "The app may ask to show notifications only for playback controls and download progress. It never sends marketing notifications."
+          },
+          {
+            "title": "Children",
+            "text": "The app is suitable for all ages and collects no data from anyone, including children."
+          },
+          {
+            "title": "Changes",
+            "text": "If this policy ever changes, the new version will be posted on this page with a new date."
+          }
+        ]
+      },
+      "ar": {
+        "summary": "تطبيق المصحف المجود لا يجمع أي بيانات شخصية. لا يوجد حساب، ولا إعلانات، ولا إحصائيات، ولا تتبّع.",
+        "sections": [
+          {
+            "title": "ما يبقى على هاتفك",
+            "text": "آخر صفحة والختمات والقارئ المختار والتلاوات المحمّلة والإعدادات تُحفظ على جهازك فقط، ولا نستطيع رؤيتها. وتُحذف كلها عند حذف التطبيق."
+          },
+          {
+            "title": "التلاوات",
+            "text": "عند الاستماع أو التحميل تُجلب التلاوة من الخادم الذي يستضيفها. وكأي موقع، يستقبل هذا الخادم البيانات الفنية الأساسية للطلب مثل عنوان IP ليرسل الصوت. لا نرسل له أي شيء عنك، ولا نحتفظ بأي سجل لما تستمع إليه."
+          },
+          {
+            "title": "الدعم المالي",
+            "text": "دعم التطبيق اختياري ولا يفتح أي ميزة. يتم الدفع عن طريق Google Play أو App Store، ولا نرى بيانات بطاقتك أو الدفع أبدًا."
+          },
+          {
+            "title": "الإشعارات",
+            "text": "قد يطلب التطبيق إظهار الإشعارات فقط للتحكم في التشغيل وتقدّم التحميل، ولا يرسل أي إشعارات تسويقية."
+          },
+          {
+            "title": "الأطفال",
+            "text": "التطبيق مناسب لكل الأعمار، ولا يجمع بيانات من أحد، بما في ذلك الأطفال."
+          },
+          {
+            "title": "التغييرات",
+            "text": "إذا تغيّرت هذه السياسة، ستُنشر النسخة الجديدة في هذه الصفحة بتاريخ جديد."
+          }
+        ]
+      }
     }
   ]
 }

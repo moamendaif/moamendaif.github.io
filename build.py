@@ -362,7 +362,8 @@ document.querySelectorAll('.copy-btn').forEach(function (b) {{
 def build_privacy(site, apps, policy):
     """privacy/<slug>/ — one bilingual (English + Arabic) privacy policy per app."""
     base = "../../"
-    app = next((a for a in apps if a["slug"] == policy["slug"]), None)
+    # "appSlug" when the policy's URL differs from the app page (Mushaf Mujawwad's page is still musahf-tajweed).
+    app = next((a for a in apps if a["slug"] == policy.get("appSlug", policy["slug"])), None)
 
     def part(lang, updated):
         rows = "\n".join(f'      <div class="policy-item"><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></div>'
