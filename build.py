@@ -87,6 +87,25 @@ SHOWCASE_JS = """<script>
 </script>"""
 
 
+# Wait until most of a fixed-size scene is in view so the introduction
+# doesn't finish while the visitor is still reading the previous section.
+SCENE_JS = """<script>
+(() => {
+  const io = new IntersectionObserver(entries => {
+    for (const en of entries) {
+      const el = en.target;
+      if (en.isIntersecting) el.classList.add("in");
+      if (el.tagName !== "VIDEO") continue;
+      const visible = en.intersectionRect.height / Math.min(en.boundingClientRect.height, window.innerHeight);
+      if (visible >= 0.7) el.play().catch(() => {});
+      else el.pause();
+    }
+  }, { threshold: Array.from({length: 21}, (_, i) => i / 20) });
+  document.querySelectorAll("#showcase .reveal").forEach(el => io.observe(el));
+})();
+</script>"""
+
+
 def e(text):
     return html.escape(str(text), quote=True)
 
@@ -200,26 +219,28 @@ def build_app(site, app):
     else:
         shots = "\n".join(f'      <div class="ph{" wide" if wide else ""}">Screenshot</div>' for _ in range(2 if wide else 4))
     showcase = ""
+    size = app.get("showcaseSize")
     if app.get("showcase"):
         # Full-width images and looping videos (.mp4, with a .jpg poster of the same name),
         # stacked with no gaps so they read as one continuous presentation.
         folder = f'{base}assets/apps/{e(app["slug"])}/'
+        dims = f' width="{int(size[0])}" height="{int(size[1])}"' if size else ""
         items = []
         for s in app["showcase"]:
             src, alt = (s["file"], s.get("alt", "")) if isinstance(s, dict) else (s, "")
             alt = e(alt or f'{app["name"]}')
             if src.endswith(".mp4"):
                 poster = src[:-4] + ".jpg"
-                items.append(f'      <video class="reveal" src="{folder}{e(src)}" poster="{folder}{e(poster)}" muted loop playsinline preload="metadata" aria-label="{alt}"></video>')
+                items.append(f'      <video class="reveal"{dims} src="{folder}{e(src)}" poster="{folder}{e(poster)}" muted loop playsinline preload="metadata" aria-label="{alt}"></video>')
             else:
-                items.append(f'      <img class="reveal" src="{folder}{e(src)}" alt="{alt}" loading="lazy">')
+                items.append(f'      <img class="reveal"{dims} src="{folder}{e(src)}" alt="{alt}" loading="lazy">')
         showcase = f"""
   <div class="section-head"><h2>A closer look</h2></div>
-  <div class="showcase">
+  <div class="showcase"{' id="showcase"' if size else ''}>
 {chr(10).join(items)}
   </div>
 """
-        script += "\n" + SHOWCASE_JS
+        script += "\n" + (SCENE_JS if size else SHOWCASE_JS)
     shots_section = "" if showcase and not app["screenshots"] else f"""  <div class="section-head"><h2>Screenshots</h2></div>
   <div class="shots{' stack' if wide and app['screenshots'] else ''}">
 {shots}
@@ -270,7 +291,7 @@ def build_app(site, app):
     </div>
   </section>
 
-  <p class="about">{e(app['description'])}</p>
+  <p class="about"{' style="margin-bottom:40px"' if size else ''}>{e(app['description'])}</p>
 {showcase}
   <div class="section-head"><h2>Features</h2></div>
   <div class="features">

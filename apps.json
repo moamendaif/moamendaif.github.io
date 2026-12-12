@@ -33,46 +33,105 @@
     {
       "slug": "asl-al-tilawa",
       "name": "Asl Al-Tilawa",
-      "tagline": "A Quran radio with the great reciters, in pure original recordings.",
-      "description": "Asl Al-Tilawa turns the great reciters into radio stations. Open a reciter and the recitation starts from a random point in the Mushaf, then flows on in order, just like tuning in to a live station. It also brings Cairo Quran Radio live, with today's schedule.",
+      "tagline": "Listen live from Cairo or tune in to your favorite Quran reciter.",
+      "description": "Choose a reciter for continuous playback, or pick a surah and save it for later.",
       "icon": "icon.png",
       "iconStyle": "ios",
       "accent": "#1AA3A8",
       "platforms": [
-        "iPhone",
         "Mac",
-        "Android",
         "Windows"
       ],
-      "status": "Coming soon",
+      "status": "Free",
       "features": [
         {
           "title": "Reciter radio",
-          "text": "Each reciter is a station that starts at a random point and continues in Mushaf order."
+          "text": "Move the dial to change reciters, or choose a new starting point for the same voice."
         },
         {
-          "title": "Cairo Quran Radio, live",
-          "text": "The live broadcast with today's full programme schedule."
+          "title": "Live from Cairo",
+          "text": "See what’s on air and check today’s and tomorrow’s schedules in Cairo time."
         },
         {
           "title": "Original recordings",
-          "text": "Clean, echo-free original recordings."
+          "text": "Use the Original edition filter to find recitations by Al-Minshawi, Al-Husary and other reciters."
         },
         {
-          "title": "Listen offline",
-          "text": "Download any surah or a full recitation and listen without a connection."
+          "title": "Offline listening",
+          "text": "Download a single surah or a full Mushaf. Your library shows how much space each recording uses."
         },
         {
-          "title": "Background playback",
-          "text": "Keeps playing on the lock screen and in the background."
+          "title": "Sleep timer",
+          "text": "Set a listening time or stop automatically at the end of a surah."
         },
         {
-          "title": "Light and dark",
-          "text": "A calm interface that follows your system appearance."
+          "title": "Arabic and English",
+          "text": "Choose your language and switch between light and dark themes."
         }
       ],
       "screenshots": [],
-      "links": []
+      "links": [
+        {
+          "label": "Download for Mac",
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-mac-1.21.dmg"
+        },
+        {
+          "label": "Windows x64",
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-setup-1.21.0-x64.exe"
+        },
+        {
+          "label": "Windows ARM64",
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-setup-1.21.0-arm64.exe"
+        },
+        {
+          "label": "View on GitHub",
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa"
+        }
+      ],
+      "version": "1.21",
+      "requirements": "macOS 15+ · Apple silicon & Intel · Windows x64 & ARM64",
+      "showcase": [
+        {
+          "file": "showcase/00-brand.mp4",
+          "alt": "A red radio needle traces three rings around the Arabic lettering of the Asl Al-Tilawa icon."
+        },
+        {
+          "file": "showcase/01-cairo.jpg",
+          "alt": "Cairo Quran Radio with an example of the current and upcoming programs in Cairo time."
+        },
+        {
+          "file": "showcase/02-radio.mp4",
+          "alt": "Moving the dial to Al-Minshawi and choosing another starting point."
+        },
+        {
+          "file": "showcase/03-player.jpg",
+          "alt": "Al-Fatihah by Al-Husary with normal, 1.25× and 1.5× playback speeds."
+        },
+        {
+          "file": "showcase/04-library.mp4",
+          "alt": "Saving Al-Fatihah and finding it in Downloads in the library."
+        },
+        {
+          "file": "showcase/05-platforms.jpg",
+          "alt": "Available now for Mac and Windows."
+        }
+      ],
+      "install": {
+        "Mac": [
+          "Open the DMG file and drag أصل التلاوة to Applications.",
+          "Launch أصل التلاوة from Applications. The same download works on Apple silicon and Intel Macs."
+        ],
+        "Windows": [
+          "Choose x64 for Intel or AMD PCs, or ARM64 for Windows on Arm. You can check System type in Settings under System, then About.",
+          "Open the installer, choose the installation folder and select Install.",
+          "Open أصل التلاوة from the Start menu."
+        ]
+      },
+      "releases": "moamendaif/Asl-Al-Tilawa",
+      "showcaseSize": [
+        1400,
+        900
+      ]
     },
     {
       "slug": "musahf-tajweed",

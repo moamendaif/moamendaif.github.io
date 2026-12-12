@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asl Al-Tilawa — Moamen Daif</title>
-<meta name="description" content="A Quran radio with the great reciters, in pure original recordings.">
+<meta name="description" content="Listen live from Cairo or tune in to your favorite Quran reciter.">
 <meta property="og:title" content="Asl Al-Tilawa — Moamen Daif">
-<meta property="og:description" content="A Quran radio with the great reciters, in pure original recordings.">
+<meta property="og:description" content="Listen live from Cairo or tune in to your favorite Quran reciter.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://moamendaif.github.io/apps/asl-al-tilawa/">
 <meta property="og:image" content="https://moamendaif.github.io/assets/apps/asl-al-tilawa/icon.png">
@@ -31,37 +31,97 @@
     <img class="icon" src="../../assets/apps/asl-al-tilawa/icon.png" alt="Asl Al-Tilawa icon">
     <div>
       <h1>Asl Al-Tilawa</h1>
-      <p class="tagline">A Quran radio with the great reciters, in pure original recordings.</p>
-      <div class="actions"><span class="btn disabled">Coming soon</span></div>
+      <p class="tagline">Listen live from Cairo or tune in to your favorite Quran reciter.</p>
+      <div class="actions"><a class="btn primary" href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-mac-1.21.dmg" target="_blank" rel="noopener">Download for Mac</a><a class="btn" href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-setup-1.21.0-x64.exe" target="_blank" rel="noopener">Windows x64</a><a class="btn" href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-setup-1.21.0-arm64.exe" target="_blank" rel="noopener">Windows ARM64</a><a class="btn" href="https://github.com/moamendaif/Asl-Al-Tilawa" target="_blank" rel="noopener">View on GitHub</a></div>
+      <div class="downloads" data-repo="moamendaif/Asl-Al-Tilawa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>0</b> <span>downloads</span></div>
     </div>
   </section>
 
-  <p class="about">Asl Al-Tilawa turns the great reciters into radio stations. Open a reciter and the recitation starts from a random point in the Mushaf, then flows on in order, just like tuning in to a live station. It also brings Cairo Quran Radio live, with today&#x27;s schedule.</p>
+  <p class="about" style="margin-bottom:40px">Choose a reciter for continuous playback, or pick a surah and save it for later.</p>
+
+  <div class="section-head"><h2>A closer look</h2></div>
+  <div class="showcase" id="showcase">
+      <video class="reveal" width="1400" height="900" src="../../assets/apps/asl-al-tilawa/showcase/00-brand.mp4" poster="../../assets/apps/asl-al-tilawa/showcase/00-brand.jpg" muted loop playsinline preload="metadata" aria-label="A red radio needle traces three rings around the Arabic lettering of the Asl Al-Tilawa icon."></video>
+      <img class="reveal" width="1400" height="900" src="../../assets/apps/asl-al-tilawa/showcase/01-cairo.jpg" alt="Cairo Quran Radio with an example of the current and upcoming programs in Cairo time." loading="lazy">
+      <video class="reveal" width="1400" height="900" src="../../assets/apps/asl-al-tilawa/showcase/02-radio.mp4" poster="../../assets/apps/asl-al-tilawa/showcase/02-radio.jpg" muted loop playsinline preload="metadata" aria-label="Moving the dial to Al-Minshawi and choosing another starting point."></video>
+      <img class="reveal" width="1400" height="900" src="../../assets/apps/asl-al-tilawa/showcase/03-player.jpg" alt="Al-Fatihah by Al-Husary with normal, 1.25× and 1.5× playback speeds." loading="lazy">
+      <video class="reveal" width="1400" height="900" src="../../assets/apps/asl-al-tilawa/showcase/04-library.mp4" poster="../../assets/apps/asl-al-tilawa/showcase/04-library.jpg" muted loop playsinline preload="metadata" aria-label="Saving Al-Fatihah and finding it in Downloads in the library."></video>
+      <img class="reveal" width="1400" height="900" src="../../assets/apps/asl-al-tilawa/showcase/05-platforms.jpg" alt="Available now for Mac and Windows." loading="lazy">
+  </div>
 
   <div class="section-head"><h2>Features</h2></div>
   <div class="features">
-      <div class="feature"><b>Reciter radio</b><span>Each reciter is a station that starts at a random point and continues in Mushaf order.</span></div>
-      <div class="feature"><b>Cairo Quran Radio, live</b><span>The live broadcast with today&#x27;s full programme schedule.</span></div>
-      <div class="feature"><b>Original recordings</b><span>Clean, echo-free original recordings.</span></div>
-      <div class="feature"><b>Listen offline</b><span>Download any surah or a full recitation and listen without a connection.</span></div>
-      <div class="feature"><b>Background playback</b><span>Keeps playing on the lock screen and in the background.</span></div>
-      <div class="feature"><b>Light and dark</b><span>A calm interface that follows your system appearance.</span></div>
+      <div class="feature"><b>Reciter radio</b><span>Move the dial to change reciters, or choose a new starting point for the same voice.</span></div>
+      <div class="feature"><b>Live from Cairo</b><span>See what’s on air and check today’s and tomorrow’s schedules in Cairo time.</span></div>
+      <div class="feature"><b>Original recordings</b><span>Use the Original edition filter to find recitations by Al-Minshawi, Al-Husary and other reciters.</span></div>
+      <div class="feature"><b>Offline listening</b><span>Download a single surah or a full Mushaf. Your library shows how much space each recording uses.</span></div>
+      <div class="feature"><b>Sleep timer</b><span>Set a listening time or stop automatically at the end of a surah.</span></div>
+      <div class="feature"><b>Arabic and English</b><span>Choose your language and switch between light and dark themes.</span></div>
   </div>
 
-  <div class="section-head"><h2>Screenshots</h2></div>
-  <div class="shots">
-      <div class="ph">Screenshot</div>
-      <div class="ph">Screenshot</div>
-      <div class="ph">Screenshot</div>
-      <div class="ph">Screenshot</div>
-  </div>
+
+  <div class="section-head"><h2>How to install</h2></div>
+  <h3 class="steps-title">Mac</h3>
+  <ol class="steps grouped">
+      <li>Open the DMG file and drag أصل التلاوة to Applications.</li>
+      <li>Launch أصل التلاوة from Applications. The same download works on Apple silicon and Intel Macs.</li>
+  </ol>
+
+  <h3 class="steps-title">Windows</h3>
+  <ol class="steps grouped last">
+      <li>Choose x64 for Intel or AMD PCs, or ARM64 for Windows on Arm. You can check System type in Settings under System, then About.</li>
+      <li>Open the installer, choose the installation folder and select Install.</li>
+      <li>Open أصل التلاوة from the Start menu.</li>
+  </ol>
 
   <div class="info">
-    <div><small>Platforms</small>iPhone · Mac · Android · Windows</div>
-    <div><small>Status</small>Coming soon</div>
+    <div><small>Platforms</small>Mac · Windows</div>
+    <div><small>Version</small>1.21 · macOS 15+ · Apple silicon &amp; Intel · Windows x64 &amp; ARM64</div>
     <div><small>Support</small><a href="mailto:moamendaif@gmail.com?subject=Asl Al-Tilawa">moamendaif@gmail.com</a></div>
   </div>
 </main>
+<script>
+(() => {
+  const io = new IntersectionObserver(entries => {
+    for (const en of entries) {
+      const el = en.target;
+      if (en.isIntersecting) el.classList.add("in");
+      if (el.tagName !== "VIDEO") continue;
+      const visible = en.intersectionRect.height / Math.min(en.boundingClientRect.height, window.innerHeight);
+      if (visible >= 0.7) el.play().catch(() => {});
+      else el.pause();
+    }
+  }, { threshold: Array.from({length: 21}, (_, i) => i / 20) });
+  document.querySelectorAll("#showcase .reveal").forEach(el => io.observe(el));
+})();
+</script>
+<script>
+(function () {
+  var box = document.querySelector('.downloads[data-repo]');
+  if (!box) return;
+  var key = 'dl:' + box.dataset.repo;
+  function show(n) {
+    box.querySelector('b').textContent = n.toLocaleString('en-US');
+    box.querySelector('span').textContent = n === 1 ? 'download' : 'downloads';
+    box.hidden = false;
+  }
+  var cached = sessionStorage.getItem(key);
+  if (cached !== null) { show(+cached); return; }
+  fetch('https://api.github.com/repos/' + box.dataset.repo + '/releases?per_page=100')
+    .then(function (r) { if (!r.ok) throw r; return r.json(); })
+    .then(function (releases) {
+      var n = 0;
+      releases.forEach(function (rel) {
+        rel.assets.forEach(function (a) {
+          if (/\.(dmg|exe|msi|apk)$/i.test(a.name)) n += a.download_count;
+        });
+      });
+      sessionStorage.setItem(key, n);
+      show(n);
+    })
+    .catch(function () {});
+})();
+</script>
 <footer id="contact"><div class="wrap cta">
   <h2>Let's make something</h2>
   <a class="mail" href="mailto:moamendaif@gmail.com">moamendaif@gmail.com</a>
