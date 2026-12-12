@@ -275,6 +275,15 @@ def build_app(site, app):
 """
         install = f"""
   <div class="section-head"><h2>How to install</h2></div>{blocks}"""
+    if guide := app.get("guide"):
+        instructions = "\n".join(f"      <li>{e(step)}</li>" for step in guide["steps"])
+        install += f"""
+  <div class="section-head" id="how-to-use"><h2>How to use</h2></div>
+  <ol class="steps grouped">
+{instructions}
+  </ol>
+  <p class="about"><a class="btn" href="{e(guide['url'])}">Install guide, shortcuts &amp; FAQ ↗</a></p>
+"""
     url = f"{site['url']}/apps/{app['slug']}/"
     page = head(f"{app['name']} — {site['name']}", app["tagline"], url,
                 f"{site['url']}/assets/apps/{app['slug']}/{app['icon']}", base)

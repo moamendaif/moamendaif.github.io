@@ -118,13 +118,24 @@
       ],
       "install": {
         "Mac": [
-          "Open the DMG file and drag أصل التلاوة to Applications.",
-          "Launch أصل التلاوة from Applications. The same download works on Apple silicon and Intel Macs."
+          "Download the Mac version for macOS 15 or later. The same file works on Apple silicon and Intel Macs.",
+          "Open the DMG and drag أصل التلاوة onto the Applications folder. Eject the disk image, then open the app from Applications.",
+          "This version isn’t notarized by Apple. If macOS can’t verify the developer, check the download and follow the Mac instructions in the installation guide."
         ],
         "Windows": [
-          "Choose x64 for Intel or AMD PCs, or ARM64 for Windows on Arm. You can check System type in Settings under System, then About.",
-          "Open the installer, choose the installation folder and select Install.",
-          "Open أصل التلاوة from the Start menu."
+          "Go to Settings → System → About and check System type. Choose x64 for Intel or AMD, or ARM64 for an Arm-based PC.",
+          "Open the matching installer and follow the setup prompts. The Windows installers are unsigned. If you see a publisher warning, check the file against the release before continuing.",
+          "Open أصل التلاوة from the Start menu or the desktop shortcut."
+        ]
+      },
+      "guide": {
+        "url": "https://github.com/moamendaif/Asl-Al-Tilawa#install",
+        "steps": [
+          "Prefer English? Click the gear icon, choose اللغة / Language → English, then reopen the app on Mac.",
+          "For live radio, select Cairo under Radio. Open Today’s schedule to see the current program and what’s next in Cairo time.",
+          "For continuous listening, turn the dial to a reciter. Choose New place to start somewhere else with the same voice.",
+          "To hear a surah from the beginning, open Mushafs, choose a reciter and click the surah title. Click the title in the bottom bar to adjust playback speed or set the sleep timer.",
+          "To listen offline, click the download arrow beside a surah. When it finishes, open Library → Downloads and choose the reciter."
         ]
       },
       "releases": "moamendaif/Asl-Al-Tilawa",
