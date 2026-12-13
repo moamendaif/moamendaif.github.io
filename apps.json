@@ -77,18 +77,18 @@
         },
         {
           "label": "Windows x64",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-x64.exe"
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22.1/asl-altilawa-setup-1.22.1-x64.exe"
         },
         {
           "label": "Windows ARM64",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-arm64.exe"
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22.1/asl-altilawa-setup-1.22.1-arm64.exe"
         },
         {
           "label": "View on GitHub",
           "url": "https://github.com/moamendaif/Asl-Al-Tilawa"
         }
       ],
-      "version": "1.22",
+      "version": "Mac 1.22 · Windows 1.22.1",
       "requirements": "macOS 15+ · Apple silicon & Intel · Windows x64 & ARM64",
       "showcase": [
         {
