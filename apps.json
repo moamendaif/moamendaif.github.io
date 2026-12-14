@@ -453,8 +453,8 @@
       "appSlug": "musahf-tajweed",
       "app": "Mushaf Mujawwad",
       "appAr": "المصحف المجود",
-      "updated": "December 10, 2026",
-      "updatedAr": "١٠ ديسمبر ٢٠٢٦",
+      "updated": "December 15, 2026",
+      "updatedAr": "١٥ ديسمبر ٢٠٢٦",
       "email": "apps@daifstudio.com",
       "en": {
         "summary": "Mushaf Mujawwad does not collect any personal data. There is no account, no ads, no analytics and no tracking.",
@@ -466,6 +466,14 @@
           {
             "title": "Recitations",
             "text": "When you listen or download, the recitation is loaded from the server that hosts it. Like any website, that server receives basic technical details of the request, such as your IP address, to send the audio. We send it nothing about you and keep no record of what you listen to."
+          },
+          {
+            "title": "Recitation check (Tasmee) and microphone",
+            "text": "Tasmee follows your recitation word by word and points out possible mistakes. The microphone works only while you press Record and stops when you press Stop. Your voice is analysed on your phone only: it is never recorded, saved or sent to any server."
+          },
+          {
+            "title": "About the correction and its sources",
+            "text": "Tasmee uses Tilawa, an open-source on-device recitation engine (MIT code, CC BY 4.0 models, github.com/yazinsai/tilawa), with Quran text from Tanzil (tanzil.net) and phonetic data from quran-transcript (MIT). It is an AI aid and can make mistakes. It does not replace a qualified, authorized teacher: the Quran is learned through oral transmission."
           },
           {
             "title": "Support payments",
@@ -495,6 +503,14 @@
           {
             "title": "التلاوات",
             "text": "عند الاستماع أو التحميل تُجلب التلاوة من الخادم الذي يستضيفها. وكأي موقع، يستقبل هذا الخادم البيانات الفنية الأساسية للطلب مثل عنوان IP ليرسل الصوت. لا نرسل له أي شيء عنك، ولا نحتفظ بأي سجل لما تستمع إليه."
+          },
+          {
+            "title": "التسميع والميكروفون",
+            "text": "ميزة التسميع تتابع قراءتك كلمة بكلمة وتنبّهك إلى الأخطاء المحتملة. يعمل الميكروفون فقط بعد ضغط «تسجيل» ويتوقف عند «إيقاف». يُحلَّل صوتك على هاتفك فقط، ولا يُسجَّل ولا يُحفَظ ولا يُرسَل إلى أي خادم."
+          },
+          {
+            "title": "عن التصحيح والمصادر",
+            "text": "يعتمد التسميع على محرّك Tilawa مفتوح المصدر الذي يعمل على الجهاز (الكود برخصة MIT والنماذج برخصة CC BY 4.0، ‏github.com/yazinsai/tilawa)، ونص القرآن من Tanzil ‏(tanzil.net)، والبيانات الصوتية من quran-transcript ‏(MIT). هذا المعلّم نموذج ذكاء اصطناعي قد يخطئ، فهو للإعانة فقط ولا يُعتمد عليه، وليس بديلًا عن معلّم متقن مُجاز؛ لأن القرآن لا يُؤخذ إلا بالمشافهة."
           },
           {
             "title": "الدعم المالي",
