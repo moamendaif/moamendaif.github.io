@@ -73,7 +73,7 @@
       "links": [
         {
           "label": "Download for Mac",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-mac-1.24.dmg"
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24.1/asl-altilawa-mac-1.24.1.dmg"
         },
         {
           "label": "Windows x64",
@@ -88,7 +88,7 @@
           "url": "https://github.com/moamendaif/Asl-Al-Tilawa"
         }
       ],
-      "version": "1.24",
+      "version": "Mac 1.24.1 · Windows 1.24",
       "requirements": "macOS 15+ · Apple silicon & Intel · Windows x64 & ARM64",
       "showcase": [
         {
@@ -118,7 +118,7 @@
       ],
       "install": {
         "Mac": [
-          "Download the Mac version for macOS 15 or later. The same file works on Apple silicon and Intel Macs.",
+          "Mac 1.24.1 fixes a startup crash in 1.23 and 1.24. If the app won’t open, download this version and replace the old copy in Applications. Requires macOS 15 or later on Apple silicon or Intel.",
           "Open the DMG and drag أصل التلاوة onto the Applications folder. Eject the disk image, then open the app from Applications.",
           "This version isn’t notarized by Apple. If macOS can’t verify the developer, check the download and follow the Mac instructions in the installation guide."
         ],
@@ -131,7 +131,7 @@
       "guide": {
         "url": "https://github.com/moamendaif/Asl-Al-Tilawa#install",
         "steps": [
-          "If you have 1.23, this update arrives automatically. Older versions need one manual installation of 1.24. Future updates download automatically and install when you quit. Open Settings → App updates to switch to manual updates or check now.",
+          "If you use 1.22.1 or earlier, install the latest version manually once. Future updates download automatically and install when you quit. Open Settings → App updates to switch to manual updates or check now.",
           "Prefer English? Click the gear icon, choose اللغة / Language → English, then reopen the app on Mac.",
           "For live radio, select Cairo under Radio. Open Today’s schedule to see the current program and what’s next in Cairo time.",
           "For continuous listening, turn the dial to a reciter. Choose New place to start somewhere else with the same voice.",
