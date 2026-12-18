@@ -284,6 +284,26 @@
         }
       ],
       "screenshots": [],
+      "install": {
+        "Mac": [
+          "Download NetWatch.dmg (about 5 MB) and open it.",
+          "Double-click Install NetWatch.pkg.",
+          "The first time, macOS says Apple could not verify “Install NetWatch.pkg” (or that it can’t check it for malicious software). This is normal for apps outside the App Store. Click Done or OK, not Move to Trash.",
+          "Open Apple menu → System Settings → Privacy & Security and scroll down to Security. Next to “Install NetWatch.pkg” was blocked, click Open Anyway. The button shows for about an hour after you try to open the installer; if it’s missing, double-click Install NetWatch.pkg once more and come back.",
+          "Enter your Mac password or use Touch ID, then click Open Anyway (or Open) in the last message.",
+          "Follow the installer: click Continue, then Install, and approve once with Touch ID, Apple Watch or your password. NetWatch then opens by itself in the menu bar, next to the clock.",
+          "On macOS 14 Sonoma you can instead Control-click Install NetWatch.pkg, choose Open, then click Open. macOS 15 removed this shortcut.",
+          "If macOS says the installer is damaged, eject the NetWatch disk image, open Terminal and run: xattr -d com.apple.quarantine ~/Downloads/NetWatch.dmg then open NetWatch.dmg again. If it reports malware, don’t open it."
+        ],
+        "Windows": [
+          "Download NetWatch-Setup.exe (about 50 MB).",
+          "If your browser holds the download back, keep it. Edge: click … next to the download → Keep → Show more → Keep anyway. Chrome: click Keep or Download suspicious file. The installer is new and not signed with a paid certificate.",
+          "Open the .exe. If Windows shows “Windows protected your PC”, click More info, then Run anyway.",
+          "When asked to allow changes to your device, click Yes. NetWatch installs right away.",
+          "Leave Open NetWatch ticked and click Finish. NetWatch appears on the taskbar, next to the clock, and starts with Windows from now on.",
+          "If Smart App Control blocks the app, there is no Run anyway button. You can only install it after turning Smart App Control off in Windows Security → App & browser control. If Windows reports a threat, stop."
+        ]
+      },
       "links": [
         {
           "label": "Download for Mac",
