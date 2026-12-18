@@ -33,7 +33,7 @@
       <h1>Asl Al-Tilawa</h1>
       <p class="tagline">Listen live from Cairo, Makkah and Madinah, or tune in to your favorite Quran reciter.</p>
       <div class="actions"><a class="btn primary" href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-mac-1.25.dmg" target="_blank" rel="noopener">Download for Mac</a><a class="btn" href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-setup-1.25.0-x64.exe" target="_blank" rel="noopener">Windows x64</a><a class="btn" href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-setup-1.25.0-arm64.exe" target="_blank" rel="noopener">Windows ARM64</a><a class="btn" href="https://github.com/moamendaif/Asl-Al-Tilawa" target="_blank" rel="noopener">View on GitHub</a></div>
-      <div class="downloads" data-repo="moamendaif/Asl-Al-Tilawa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>62</b> <span>downloads</span></div>
+      <div class="downloads" data-repo="moamendaif/Asl-Al-Tilawa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>67</b> <span>downloads</span></div>
     </div>
   </section>
 
@@ -63,16 +63,23 @@
   <div class="section-head"><h2>How to install</h2></div>
   <h3 class="steps-title">Mac</h3>
   <ol class="steps grouped">
-      <li>Download the Mac version for macOS 15 or later. The same file works on Apple silicon and Intel Macs.</li>
-      <li>Open the DMG and drag أصل التلاوة onto the Applications folder. Eject the disk image, then open the app from Applications.</li>
-      <li>This version isn’t notarized by Apple. If macOS can’t verify the developer, check the download and follow the Mac instructions in the installation guide.</li>
+      <li>Download the Mac version (macOS 15 or later, Apple silicon and Intel) and open the DMG.</li>
+      <li>Drag أصل التلاوة onto the Applications folder, eject the disk image, then double-click أصل التلاوة in Applications.</li>
+      <li>The first time, macOS says Apple could not verify “أصل التلاوة” (or that it can’t check it for malicious software). This is normal for apps outside the App Store. Click Done or OK, not Move to Trash.</li>
+      <li>Open Apple menu → System Settings → Privacy &amp; Security and scroll down to Security. Next to “أصل التلاوة” was blocked, click Open Anyway. The button shows for about an hour after you try to open the app; if it’s missing, open the app once more and come back.</li>
+      <li>Enter your Mac password or use Touch ID, then click Open Anyway (or Open) in the last message. You only do this once.</li>
+      <li>If macOS says the app is damaged, open Terminal and run: xattr -cr &quot;/Applications/أصل التلاوة.app&quot; then open the app again. If it reports malware, don’t open it.</li>
   </ol>
 
   <h3 class="steps-title">Windows</h3>
   <ol class="steps grouped last">
-      <li>Go to Settings → System → About and check System type. Choose x64 for Intel or AMD, or ARM64 for an Arm-based PC.</li>
-      <li>Open the matching installer and follow the setup prompts. The Windows installers are unsigned. If you see a publisher warning, check the file against the release before continuing.</li>
+      <li>Check Settings → System → About → System type. Choose Windows x64 for an x64-based processor, or Windows ARM64 for an ARM-based processor.</li>
+      <li>Download the matching installer.</li>
+      <li>If your browser holds the download back, keep it. Edge: click … next to the download → Keep → Show more → Keep anyway. Chrome: click Keep or Download suspicious file. The installer is new and not signed with a paid certificate.</li>
+      <li>Open the .exe. If Windows shows “Windows protected your PC”, click More info, then Run anyway. When asked to allow changes to your device, click Yes.</li>
+      <li>Follow the setup prompts. The installer chooses the destination folder for you.</li>
       <li>Open أصل التلاوة from the Start menu or the desktop shortcut.</li>
+      <li>If Smart App Control blocks the app, there is no Run anyway button. You can only install it after turning Smart App Control off in Windows Security → App &amp; browser control. If Windows reports a threat, stop.</li>
   </ol>
 
   <div class="section-head" id="how-to-use"><h2>How to use</h2></div>
