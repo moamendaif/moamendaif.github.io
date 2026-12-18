@@ -33,7 +33,7 @@
       <h1>Mushaf Mujawwad</h1>
       <p class="tagline">The color-coded Tajweed Mushaf for Mac and Windows, with real page turns.</p>
       <div class="actions"><a class="btn primary" href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg" target="_blank" rel="noopener">Download for Mac</a><a class="btn" href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe" target="_blank" rel="noopener">Download for Windows</a><a class="btn" href="https://github.com/moamendaif/Musahf-Tajweed" target="_blank" rel="noopener">View on GitHub</a></div>
-      <div class="downloads" data-repo="moamendaif/Musahf-Tajweed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>154</b> <span>downloads</span></div>
+      <div class="downloads" data-repo="moamendaif/Musahf-Tajweed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>161</b> <span>downloads</span></div>
     </div>
   </section>
 
@@ -64,17 +64,22 @@
   <h3 class="steps-title">Mac</h3>
   <ol class="steps grouped">
       <li>Download Musahf-Tajweed.dmg (about 350 MB) and open it.</li>
-      <li>Drag Mushaf Mujawwad onto the Applications folder.</li>
-      <li>Open Mushaf Mujawwad from Applications or Launchpad.</li>
-      <li>The first time, macOS may say it can&#x27;t verify the developer. Click Done, then open System Settings → Privacy &amp; Security, scroll down and click Open Anyway next to Mushaf Mujawwad. You only do this once.</li>
+      <li>Drag Mushaf Mujawwad onto the Applications folder, eject the disk image, then double-click Mushaf Mujawwad in Applications.</li>
+      <li>The first time, macOS says Apple could not verify “Mushaf Mujawwad” (or that it can’t check it for malicious software). This is normal for apps outside the App Store. Click Done or OK, not Move to Trash.</li>
+      <li>Open Apple menu → System Settings → Privacy &amp; Security and scroll down to Security. Next to “Mushaf Mujawwad” was blocked, click Open Anyway. The button shows for about an hour after you try to open the app; if it’s missing, open the app once more and come back.</li>
+      <li>Enter your Mac password or use Touch ID, then click Open Anyway (or Open) in the last message. You only do this once.</li>
+      <li>On macOS 14 Sonoma you can instead Control-click Mushaf Mujawwad in Applications, choose Open, then click Open. macOS 15 removed this shortcut.</li>
+      <li>If macOS says the app is damaged, open Terminal and run: xattr -cr &quot;/Applications/Mushaf Mujawwad.app&quot; then open the app again. If it reports malware, don’t open it.</li>
   </ol>
 
   <h3 class="steps-title">Windows</h3>
   <ol class="steps grouped last">
-      <li>Download Musahf-Tajweed-Setup.exe (about 400 MB) and open it.</li>
-      <li>If Windows shows “Windows protected your PC”, click More info, then Run anyway. This appears because the app is new and not yet signed with a paid certificate.</li>
-      <li>Click Yes to let the installer make changes, choose whether you want a desktop shortcut, and click Install.</li>
-      <li>Open Mushaf Mujawwad from the Start menu.</li>
+      <li>Download Musahf-Tajweed-Setup.exe (about 400 MB).</li>
+      <li>If your browser holds the download back, keep it. Edge: click … next to the download → Keep → Show more → Keep anyway. Chrome: click Keep or Download suspicious file. The installer is new and not signed with a paid certificate.</li>
+      <li>Open the .exe. If Windows shows “Windows protected your PC”, click More info, then Run anyway. When asked to allow changes to your device, click Yes.</li>
+      <li>Choose whether you want a desktop shortcut, and click Install.</li>
+      <li>Open Mushaf Mujawwad from the Start menu or the desktop shortcut.</li>
+      <li>If Smart App Control blocks the app, there is no Run anyway button. You can only install it after turning Smart App Control off in Windows Security → App &amp; browser control. If Windows reports a threat, stop.</li>
   </ol>
 
   <div class="info">

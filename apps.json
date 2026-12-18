@@ -118,14 +118,21 @@
       ],
       "install": {
         "Mac": [
-          "Download the Mac version for macOS 15 or later. The same file works on Apple silicon and Intel Macs.",
-          "Open the DMG and drag أصل التلاوة onto the Applications folder. Eject the disk image, then open the app from Applications.",
-          "This version isn’t notarized by Apple. If macOS can’t verify the developer, check the download and follow the Mac instructions in the installation guide."
+          "Download the Mac version (macOS 15 or later, Apple silicon and Intel) and open the DMG.",
+          "Drag أصل التلاوة onto the Applications folder, eject the disk image, then double-click أصل التلاوة in Applications.",
+          "The first time, macOS says Apple could not verify “أصل التلاوة” (or that it can’t check it for malicious software). This is normal for apps outside the App Store. Click Done or OK, not Move to Trash.",
+          "Open Apple menu → System Settings → Privacy & Security and scroll down to Security. Next to “أصل التلاوة” was blocked, click Open Anyway. The button shows for about an hour after you try to open the app; if it’s missing, open the app once more and come back.",
+          "Enter your Mac password or use Touch ID, then click Open Anyway (or Open) in the last message. You only do this once.",
+          "If macOS says the app is damaged, open Terminal and run: xattr -cr \"/Applications/أصل التلاوة.app\" then open the app again. If it reports malware, don’t open it."
         ],
         "Windows": [
-          "Go to Settings → System → About and check System type. Choose x64 for Intel or AMD, or ARM64 for an Arm-based PC.",
-          "Open the matching installer and follow the setup prompts. The Windows installers are unsigned. If you see a publisher warning, check the file against the release before continuing.",
-          "Open أصل التلاوة from the Start menu or the desktop shortcut."
+          "Check Settings → System → About → System type. Choose Windows x64 for an x64-based processor, or Windows ARM64 for an ARM-based processor.",
+          "Download the matching installer.",
+          "If your browser holds the download back, keep it. Edge: click … next to the download → Keep → Show more → Keep anyway. Chrome: click Keep or Download suspicious file. The installer is new and not signed with a paid certificate.",
+          "Open the .exe. If Windows shows “Windows protected your PC”, click More info, then Run anyway. When asked to allow changes to your device, click Yes.",
+          "Follow the setup prompts. The installer chooses the destination folder for you.",
+          "Open أصل التلاوة from the Start menu or the desktop shortcut.",
+          "If Smart App Control blocks the app, there is no Run anyway button. You can only install it after turning Smart App Control off in Windows Security → App & browser control. If Windows reports a threat, stop."
         ]
       },
       "guide": {
@@ -203,15 +210,20 @@
       "install": {
         "Mac": [
           "Download Musahf-Tajweed.dmg (about 350 MB) and open it.",
-          "Drag Mushaf Mujawwad onto the Applications folder.",
-          "Open Mushaf Mujawwad from Applications or Launchpad.",
-          "The first time, macOS may say it can't verify the developer. Click Done, then open System Settings → Privacy & Security, scroll down and click Open Anyway next to Mushaf Mujawwad. You only do this once."
+          "Drag Mushaf Mujawwad onto the Applications folder, eject the disk image, then double-click Mushaf Mujawwad in Applications.",
+          "The first time, macOS says Apple could not verify “Mushaf Mujawwad” (or that it can’t check it for malicious software). This is normal for apps outside the App Store. Click Done or OK, not Move to Trash.",
+          "Open Apple menu → System Settings → Privacy & Security and scroll down to Security. Next to “Mushaf Mujawwad” was blocked, click Open Anyway. The button shows for about an hour after you try to open the app; if it’s missing, open the app once more and come back.",
+          "Enter your Mac password or use Touch ID, then click Open Anyway (or Open) in the last message. You only do this once.",
+          "On macOS 14 Sonoma you can instead Control-click Mushaf Mujawwad in Applications, choose Open, then click Open. macOS 15 removed this shortcut.",
+          "If macOS says the app is damaged, open Terminal and run: xattr -cr \"/Applications/Mushaf Mujawwad.app\" then open the app again. If it reports malware, don’t open it."
         ],
         "Windows": [
-          "Download Musahf-Tajweed-Setup.exe (about 400 MB) and open it.",
-          "If Windows shows “Windows protected your PC”, click More info, then Run anyway. This appears because the app is new and not yet signed with a paid certificate.",
-          "Click Yes to let the installer make changes, choose whether you want a desktop shortcut, and click Install.",
-          "Open Mushaf Mujawwad from the Start menu."
+          "Download Musahf-Tajweed-Setup.exe (about 400 MB).",
+          "If your browser holds the download back, keep it. Edge: click … next to the download → Keep → Show more → Keep anyway. Chrome: click Keep or Download suspicious file. The installer is new and not signed with a paid certificate.",
+          "Open the .exe. If Windows shows “Windows protected your PC”, click More info, then Run anyway. When asked to allow changes to your device, click Yes.",
+          "Choose whether you want a desktop shortcut, and click Install.",
+          "Open Mushaf Mujawwad from the Start menu or the desktop shortcut.",
+          "If Smart App Control blocks the app, there is no Run anyway button. You can only install it after turning Smart App Control off in Windows Security → App & browser control. If Windows reports a threat, stop."
         ]
       },
       "links": [
