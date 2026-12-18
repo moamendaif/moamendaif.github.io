@@ -33,7 +33,7 @@
       <h1>NetWatch</h1>
       <p class="tagline">Live network speed and the apps using it, right next to your clock. For Mac and Windows.</p>
       <div class="actions"><a class="btn primary" href="https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch.dmg" target="_blank" rel="noopener">Download for Mac</a><a class="btn" href="https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch-Setup.exe" target="_blank" rel="noopener">Download for Windows</a><a class="btn" href="https://github.com/moamendaif/NetWatch" target="_blank" rel="noopener">View on GitHub</a></div>
-      <div class="downloads" data-repo="moamendaif/NetWatch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>126</b> <span>downloads</span></div>
+      <div class="downloads" data-repo="moamendaif/NetWatch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>137</b> <span>downloads</span></div>
     </div>
   </section>
 
@@ -62,6 +62,29 @@
       <div class="feature"><b>Updates by itself</b><span>New versions install quietly, and every update is signed and checked first.</span></div>
   </div>
 
+
+  <div class="section-head"><h2>How to install</h2></div>
+  <h3 class="steps-title">Mac</h3>
+  <ol class="steps grouped">
+      <li>Download NetWatch.dmg (about 5 MB) and open it.</li>
+      <li>Double-click Install NetWatch.pkg.</li>
+      <li>The first time, macOS says Apple could not verify “Install NetWatch.pkg” (or that it can’t check it for malicious software). This is normal for apps outside the App Store. Click Done or OK, not Move to Trash.</li>
+      <li>Open Apple menu → System Settings → Privacy &amp; Security and scroll down to Security. Next to “Install NetWatch.pkg” was blocked, click Open Anyway. The button shows for about an hour after you try to open the installer; if it’s missing, double-click Install NetWatch.pkg once more and come back.</li>
+      <li>Enter your Mac password or use Touch ID, then click Open Anyway (or Open) in the last message.</li>
+      <li>Follow the installer: click Continue, then Install, and approve once with Touch ID, Apple Watch or your password. NetWatch then opens by itself in the menu bar, next to the clock.</li>
+      <li>On macOS 14 Sonoma you can instead Control-click Install NetWatch.pkg, choose Open, then click Open. macOS 15 removed this shortcut.</li>
+      <li>If macOS says the installer is damaged, eject the NetWatch disk image, open Terminal and run: xattr -d com.apple.quarantine ~/Downloads/NetWatch.dmg then open NetWatch.dmg again. If it reports malware, don’t open it.</li>
+  </ol>
+
+  <h3 class="steps-title">Windows</h3>
+  <ol class="steps grouped last">
+      <li>Download NetWatch-Setup.exe (about 50 MB).</li>
+      <li>If your browser holds the download back, keep it. Edge: click … next to the download → Keep → Show more → Keep anyway. Chrome: click Keep or Download suspicious file. The installer is new and not signed with a paid certificate.</li>
+      <li>Open the .exe. If Windows shows “Windows protected your PC”, click More info, then Run anyway.</li>
+      <li>When asked to allow changes to your device, click Yes. NetWatch installs right away.</li>
+      <li>Leave Open NetWatch ticked and click Finish. NetWatch appears on the taskbar, next to the clock, and starts with Windows from now on.</li>
+      <li>If Smart App Control blocks the app, there is no Run anyway button. You can only install it after turning Smart App Control off in Windows Security → App &amp; browser control. If Windows reports a threat, stop.</li>
+  </ol>
 
   <div class="info">
     <div><small>Platforms</small>Mac · Windows</div>
