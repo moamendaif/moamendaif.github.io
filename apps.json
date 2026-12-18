@@ -33,7 +33,7 @@
     {
       "slug": "asl-al-tilawa",
       "name": "Asl Al-Tilawa",
-      "tagline": "Listen live from Cairo or tune in to your favorite Quran reciter.",
+      "tagline": "Listen live from Cairo, Makkah and Madinah, or tune in to your favorite Quran reciter.",
       "description": "Choose a reciter for continuous playback, or pick a surah and save it for later.",
       "icon": "icon.png",
       "iconStyle": "ios",
@@ -73,22 +73,22 @@
       "links": [
         {
           "label": "Download for Mac",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24.1/asl-altilawa-mac-1.24.1.dmg"
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-mac-1.25.dmg"
         },
         {
           "label": "Windows x64",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-setup-1.24.0-x64.exe"
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-setup-1.25.0-x64.exe"
         },
         {
           "label": "Windows ARM64",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-setup-1.24.0-arm64.exe"
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-setup-1.25.0-arm64.exe"
         },
         {
           "label": "View on GitHub",
           "url": "https://github.com/moamendaif/Asl-Al-Tilawa"
         }
       ],
-      "version": "Mac 1.24.1 · Windows 1.24",
+      "version": "1.25",
       "requirements": "macOS 15+ · Apple silicon & Intel · Windows x64 & ARM64",
       "showcase": [
         {
@@ -118,7 +118,7 @@
       ],
       "install": {
         "Mac": [
-          "Mac 1.24.1 fixes a startup crash in 1.23 and 1.24. If the app won’t open, download this version and replace the old copy in Applications. Requires macOS 15 or later on Apple silicon or Intel.",
+          "Download the Mac version for macOS 15 or later. The same file works on Apple silicon and Intel Macs.",
           "Open the DMG and drag أصل التلاوة onto the Applications folder. Eject the disk image, then open the app from Applications.",
           "This version isn’t notarized by Apple. If macOS can’t verify the developer, check the download and follow the Mac instructions in the installation guide."
         ],
@@ -133,7 +133,7 @@
         "steps": [
           "If you use 1.22.1 or earlier, install the latest version manually once. Future updates download automatically and install when you quit. Open Settings → App updates to switch to manual updates or check now.",
           "Prefer English? Click the gear icon, choose اللغة / Language → English, then reopen the app on Mac.",
-          "For live radio, select Cairo under Radio. Open Today’s schedule to see the current program and what’s next in Cairo time.",
+          "For live radio, choose Cairo, Makkah or Madinah under Quran Radios. Makkah and Madinah play audio only, so they use little data. Open Today’s schedule to see the current program and what’s next in Cairo time.",
           "For continuous listening, turn the dial to a reciter. Choose New place to start somewhere else with the same voice.",
           "To hear a surah from the beginning, open Mushafs, choose a reciter and click the surah title. Click the title in the bottom bar to adjust playback speed or set the sleep timer.",
           "To listen offline, click the download arrow beside a surah. When it finishes, open Library → Downloads and choose the reciter."
@@ -402,7 +402,7 @@
           },
           {
             "title": "Audio and the radio schedule",
-            "text": "Recitations, the live radio stream and the Cairo Quran Radio schedule are loaded from the servers that host them. Like any website, those servers receive the basic technical details of each request, such as your IP address. We do not send them anything about you."
+            "text": "Recitations, the live radio streams (Cairo, Makkah and Madinah) and the Cairo Quran Radio schedule are loaded from the servers that host them. Like any website, those servers receive the basic technical details of each request, such as your IP address. We do not send them anything about you."
           },
           {
             "title": "Contacting us",
