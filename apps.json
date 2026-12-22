@@ -76,20 +76,16 @@
           "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg"
         },
         {
-          "label": "Windows x64",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-x64.exe"
-        },
-        {
-          "label": "Windows ARM64",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-arm64.exe"
+          "label": "Get it from Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9NB6DBM5FPZS"
         },
         {
           "label": "View on GitHub",
           "url": "https://github.com/moamendaif/Asl-Al-Tilawa"
         }
       ],
-      "version": "1.26",
-      "requirements": "macOS 15+ · Apple silicon & Intel · Windows x64 & ARM64",
+      "version": "1.26 for Mac",
+      "requirements": "macOS 15+ · Apple silicon & Intel · Windows on Microsoft Store (x64 & ARM64)",
       "showcase": [
         {
           "file": "showcase/00-brand.mp4",
@@ -113,7 +109,7 @@
         },
         {
           "file": "showcase/05-platforms.jpg",
-          "alt": "Available now for Mac and Windows."
+          "alt": "Available now for Mac and Windows. The Mac version is on GitHub and the Windows version is on Microsoft Store."
         }
       ],
       "install": {
@@ -126,19 +122,16 @@
           "If macOS says the app is damaged, open Terminal and run: xattr -cr \"/Applications/أصل التلاوة.app\" then open the app again. If it reports malware, don’t open it."
         ],
         "Windows": [
-          "Check Settings → System → About → System type. Choose Windows x64 for an x64-based processor, or Windows ARM64 for an ARM-based processor.",
-          "Download the matching installer.",
-          "If your browser holds the download back, keep it. Edge: click … next to the download → Keep → Show more → Keep anyway. Chrome: click Keep or Download suspicious file. The installer is new and not signed with a paid certificate.",
-          "Open the .exe. If Windows shows “Windows protected your PC”, click More info, then Run anyway. When asked to allow changes to your device, click Yes.",
-          "Follow the setup prompts. The installer chooses the destination folder for you.",
-          "Open أصل التلاوة from the Start menu or the desktop shortcut.",
-          "If Smart App Control blocks the app, there is no Run anyway button. You can only install it after turning Smart App Control off in Windows Security → App & browser control. If Windows reports a threat, stop."
+          "Click Get it from Microsoft Store at the top of this page, or open the Microsoft Store app and search for Asl Al-Tilawa or أصل التلاوة. The publisher is Moamen Daif.",
+          "On the web page, click the install button, and allow the browser to open Microsoft Store if it asks. In the Store app, click Get or Install. The app is free. The Store picks the right version for your processor.",
+          "When the download finishes, click Open. Later, open أصل التلاوة from the Start menu. Microsoft Store keeps it up to date.",
+          "If you installed the Windows version from GitHub before, install the Store version, open it and check your favorites and downloads, then remove the old copy from Settings → Apps → Installed apps."
         ]
       },
       "guide": {
         "url": "https://github.com/moamendaif/Asl-Al-Tilawa#install",
         "steps": [
-          "If you use 1.22.1 or earlier, install the latest version manually once. Future updates download automatically and install when you quit. Open Settings → App updates to switch to manual updates or check now.",
+          "On Mac, updates download automatically and install when you quit. Open Settings → App updates to switch to manual updates or check now. If you use 1.22.1 or earlier, install the latest version manually once. On Windows, Microsoft Store updates the app.",
           "Prefer English? Click the gear icon, choose اللغة / Language → English, then reopen the app on Mac.",
           "For live radio, choose Cairo, Makkah or Madinah under Quran Radios. Makkah and Madinah play audio only, so they use little data. Open Today’s schedule to see the current program and what’s next in Cairo time.",
           "For continuous listening, turn the dial to a reciter. Choose New place to start somewhere else with the same voice.",
@@ -197,7 +190,7 @@
         },
         {
           "title": "Updates by itself",
-          "text": "New versions download and install on their own, signed and checked first. You can turn this off in Settings."
+          "text": "New versions install on their own: from Microsoft Store on Windows, and signed and checked by the app on the Mac, where you can turn this off in Settings."
         }
       ],
       "screenshots": [
@@ -218,12 +211,10 @@
           "If macOS says the app is damaged, open Terminal and run: xattr -cr \"/Applications/Mushaf Mujawwad.app\" then open the app again. If it reports malware, don’t open it."
         ],
         "Windows": [
-          "Download Musahf-Tajweed-Setup.exe (about 400 MB).",
-          "If your browser holds the download back, keep it. Edge: click … next to the download → Keep → Show more → Keep anyway. Chrome: click Keep or Download suspicious file. The installer is new and not signed with a paid certificate.",
-          "Open the .exe. If Windows shows “Windows protected your PC”, click More info, then Run anyway. When asked to allow changes to your device, click Yes.",
-          "Choose whether you want a desktop shortcut, and click Install.",
-          "Open Mushaf Mujawwad from the Start menu or the desktop shortcut.",
-          "If Smart App Control blocks the app, there is no Run anyway button. You can only install it after turning Smart App Control off in Windows Security → App & browser control. If Windows reports a threat, stop."
+          "Click Get it from Microsoft Store at the top of this page, or open the Microsoft Store app and search for Al-Mushaf Al-Mujawwad or المصحف المجود. The publisher is Moamen Daif.",
+          "On the web page, click the install button, and allow the browser to open Microsoft Store if it asks. In the Store app, click Get or Install. The app is free. The download is about 430 MB, because all the pages are inside it.",
+          "When the download finishes, click Open. Later, open it from the Start menu. Microsoft Store keeps it up to date.",
+          "If you installed the Windows version from GitHub before, install the Store version, open it and check your bookmarks, then remove the old copy from Settings → Apps → Installed apps."
         ]
       },
       "links": [
@@ -232,16 +223,16 @@
           "url": "https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg"
         },
         {
-          "label": "Download for Windows",
-          "url": "https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe"
+          "label": "Get it from Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9PCWSRVLXR4D"
         },
         {
           "label": "View on GitHub",
           "url": "https://github.com/moamendaif/Musahf-Tajweed"
         }
       ],
-      "version": "1.4.2",
-      "requirements": "macOS 14+ · Apple Silicon & Intel · Windows 11 (64-bit)"
+      "version": "1.4.2 for Mac",
+      "requirements": "macOS 14+ · Apple Silicon & Intel · Windows on Microsoft Store (x64)"
     },
     {
       "slug": "netwatch",
