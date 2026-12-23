@@ -73,7 +73,7 @@
       "links": [
         {
           "label": "Download for Mac",
-          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg"
+          "url": "https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.27/asl-altilawa-mac-1.27.dmg"
         },
         {
           "label": "Get it from Microsoft Store",
@@ -84,7 +84,7 @@
           "url": "https://github.com/moamendaif/Asl-Al-Tilawa"
         }
       ],
-      "version": "1.26 for Mac",
+      "version": "1.27 for Mac",
       "requirements": "macOS 15+ · Apple silicon & Intel · Windows on Microsoft Store (x64 & ARM64)",
       "showcase": [
         {
