@@ -476,19 +476,27 @@
       "appSlug": "musahf-tajweed",
       "app": "Mushaf Mujawwad",
       "appAr": "المصحف المجود",
-      "updated": "December 15, 2026",
-      "updatedAr": "١٥ ديسمبر ٢٠٢٦",
+      "updated": "December 23, 2026",
+      "updatedAr": "٢٣ ديسمبر ٢٠٢٦",
       "email": "moamendaif@gmail.com",
       "en": {
-        "summary": "Mushaf Mujawwad does not collect any personal data. There is no account, no ads, no analytics and no tracking.",
+        "summary": "Mushaf Mujawwad collects only what the optional weekly ranking needs: the nickname you choose and your activity in the app. There is no email, no phone number, no ads, no analytics and no tracking.",
         "sections": [
           {
             "title": "What stays on your phone",
             "text": "Your last page, khatmas, chosen reciter, downloaded recitations and settings are saved only on your device. We cannot see them. Deleting the app deletes them."
           },
           {
+            "title": "The weekly ranking (iPhone and Android)",
+            "text": "Nothing is sent before you enter a nickname. After that, the app sends our server your nickname and the activity that earns points: the day, the type (reading, recitation, listening or quiz), the page number and the quiz score. A random code made for this installation links your points together. It is not connected to your real name, phone number or email. We use all this only to calculate points and show the ranking. Your nickname and points are visible to others who open the ranking, so choose a nickname that does not identify you."
+          },
+          {
+            "title": "Where it is kept, and how to delete it",
+            "text": "Ranking data is stored with Cloudflare, our hosting provider. We do not sell it or share it with advertisers. Your internet address (IP) is used briefly to stop excessive requests and is not saved with your points. The data stays until you delete it: open Top ten and tap «Delete my name and points». Do this before removing the app, because removing the app alone does not erase it from the server."
+          },
+          {
             "title": "Recitations",
-            "text": "When you listen or download, the recitation is loaded from the server that hosts it. Like any website, that server receives basic technical details of the request, such as your IP address, to send the audio. We send it nothing about you and keep no record of what you listen to."
+            "text": "When you listen or download, the recitation is loaded from the server that hosts it. Like any website, that server receives basic technical details of the request, such as your IP address, to send the audio. We send that server nothing about you. If you joined the ranking, pages you finish listening to count as activity, as explained above."
           },
           {
             "title": "Recitation check (Tasmee) and microphone",
@@ -508,7 +516,7 @@
           },
           {
             "title": "Children",
-            "text": "The app is suitable for all ages and collects no data from anyone, including children."
+            "text": "The app is suitable for all ages. The ranking is optional. Children should ask a parent before joining it and should not use their real name."
           },
           {
             "title": "Changes",
@@ -517,15 +525,23 @@
         ]
       },
       "ar": {
-        "summary": "تطبيق المصحف المجود لا يجمع أي بيانات شخصية. لا يوجد حساب، ولا إعلانات، ولا إحصائيات، ولا تتبّع.",
+        "summary": "لا يجمع تطبيق المصحف المجود إلا ما يحتاجه الترتيب الأسبوعي الاختياري: الاسم المستعار الذي تختاره ونشاطك في التطبيق. لا بريد إلكتروني، ولا رقم هاتف، ولا إعلانات، ولا إحصائيات، ولا تتبّع.",
         "sections": [
           {
             "title": "ما يبقى على هاتفك",
             "text": "آخر صفحة والختمات والقارئ المختار والتلاوات المحمّلة والإعدادات تُحفظ على جهازك فقط، ولا نستطيع رؤيتها. وتُحذف كلها عند حذف التطبيق."
           },
           {
+            "title": "الترتيب الأسبوعي (الآيفون والأندرويد)",
+            "text": "لا يُرسَل أي شيء قبل أن تكتب اسمًا مستعارًا. بعد ذلك يرسل التطبيق إلى خادمنا اسمك المستعار والنشاط الذي يضيف نقاطًا: اليوم، والنوع (قراءة أو تسميع أو استماع أو اختبار)، ورقم الصفحة، ونتيجة الاختبار. ويربط نقاطك ببعضها رمز عشوائي خاص بهذا التثبيت، غير مرتبط باسمك الحقيقي أو رقم هاتفك أو بريدك. نستخدم ذلك لحساب النقاط وعرض الترتيب فقط. يظهر اسمك المستعار ونقاطك لمن يفتح الترتيب، فاختر اسمًا لا يدل عليك."
+          },
+          {
+            "title": "أين تُحفظ البيانات وكيف تحذفها",
+            "text": "تُحفظ بيانات الترتيب لدى Cloudflare، مزوّد الاستضافة. لا نبيعها ولا نشاركها مع معلنين. يُستخدم عنوان الإنترنت (IP) لحظيًا لمنع الطلبات الزائدة، ولا يُحفظ مع نقاطك. تبقى البيانات حتى تحذفها: افتح «العشرة الأوائل» واضغط «احذف اسمي ونقاطي». افعل ذلك قبل حذف التطبيق، لأن حذف التطبيق وحده لا يحذفها من الخادم."
+          },
+          {
             "title": "التلاوات",
-            "text": "عند الاستماع أو التحميل تُجلب التلاوة من الخادم الذي يستضيفها. وكأي موقع، يستقبل هذا الخادم البيانات الفنية الأساسية للطلب مثل عنوان IP ليرسل الصوت. لا نرسل له أي شيء عنك، ولا نحتفظ بأي سجل لما تستمع إليه."
+            "text": "عند الاستماع أو التحميل تُجلب التلاوة من الخادم الذي يستضيفها. وكأي موقع، يستقبل هذا الخادم البيانات الفنية الأساسية للطلب مثل عنوان IP ليرسل الصوت. لا نرسل إلى هذا الخادم أي شيء عنك. وإذا شاركت في الترتيب، تُحتسب الصفحات التي تكمل الاستماع إليها ضمن نشاطك كما هو موضّح أعلاه."
           },
           {
             "title": "التسميع والميكروفون",
@@ -545,7 +561,7 @@
           },
           {
             "title": "الأطفال",
-            "text": "التطبيق مناسب لكل الأعمار، ولا يجمع بيانات من أحد، بما في ذلك الأطفال."
+            "text": "التطبيق مناسب لكل الأعمار، والترتيب اختياري. على الأطفال استئذان أحد الوالدين قبل المشاركة فيه، وعدم استخدام اسمهم الحقيقي."
           },
           {
             "title": "التغييرات",
